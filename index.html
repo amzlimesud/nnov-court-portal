@@ -672,7 +672,7 @@
                 <div class="footer-muted">603004, г. Нижний Новгород • Взаимодействие с НГУП им. А. А. Краевского</div>
             </div>
             <div class="footer-muted" style="text-align:right;">
-                <div id="footer-storage-mode">Хранилище: localStorage (ожидает конфигурацию Firebase)</div>
+                <div id="footer-storage-mode">Хранилище: localStorage</div>
                 <div id="footer-code-hint">Код доступа активен</div>
             </div>
         </div>
@@ -684,103 +684,135 @@
         import { getFirestore, doc, getDoc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
         const STORAGE_KEY = 'nnov_oblast_court_portal_v3';
-        const appId = typeof __app_id !== 'undefined' ? __app_id : 'nnov-court-portal';
 
-        let cloudDb = null;
-        let cloudUser = null;
+        const firebaseConfig = {
+            apiKey: "AIzaSyBBzwzciegZWFUpSkIFmGXb7c_oaDEzR0M",
+            authDomain: "nnov-court-portal-503d2.firebaseapp.com",
+            projectId: "nnov-court-portal-503d2",
+            storageBucket: "nnov-court-portal-503d2.firebasestorage.app",
+            messagingSenderId: "883074644182",
+            appId: "1:883074644182:web:494979be26eb5aa4957177"
+        };
+
+        const appId = firebaseConfig.projectId || 'nnov-court-portal-503d2';
+
         let cloudDocRef = null;
         let cloudModeActive = false;
+        let snapshotUnsub = null;
 
         function setStorageFooterStatus(text) {
             const el = document.getElementById('footer-storage-mode');
             if (el) el.textContent = text;
         }
 
+        function applyIncomingState(remoteData) {
+            if (!remoteData || !Array.isArray(remoteData.users) || remoteData.users.length === 0) return;
+            window.appData = remoteData;
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(window.appData));
+            } catch (e) {
+                // Ignore localStorage quota issues on sync
+            }
+            if (window.currentUser) {
+                const refUser = window.appData.users.find(function (u) { return u.id === window.currentUser.id; });
+                if (refUser) window.currentUser = refUser;
+                window.renderNavigation();
+                window.renderActiveSection();
+            }
+            const codeHint = document.getElementById('footer-code-hint');
+            if (codeHint && window.appData.accessCode) {
+                codeHint.textContent = 'Действующий код доступа: ' + window.appData.accessCode;
+            }
+        }
+
+        async function trySignInQuietly(fbAuth) {
+            try {
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    const cred = await signInWithCustomToken(fbAuth, __initial_auth_token);
+                    return cred && cred.user ? cred.user : null;
+                }
+                const cred = await signInAnonymously(fbAuth);
+                return cred && cred.user ? cred.user : null;
+            } catch (authErr) {
+                return null;
+            }
+        }
+
+        async function connectCloudDoc() {
+            if (!cloudDocRef) return;
+            if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+                cloudModeActive = false;
+                setStorageFooterStatus('Хранилище: localStorage (нет подключения к сети)');
+                return;
+            }
+
+            try {
+                const snap = await getDoc(cloudDocRef);
+                cloudModeActive = true;
+                setStorageFooterStatus('Хранилище: Firebase Firestore (общий доступ)');
+
+                if (snap.exists() && snap.data() && snap.data().payload) {
+                    const remoteData = JSON.parse(snap.data().payload);
+                    applyIncomingState(remoteData);
+                } else {
+                    await window.syncToCloud();
+                }
+
+                if (typeof snapshotUnsub === 'function') {
+                    snapshotUnsub();
+                }
+                snapshotUnsub = onSnapshot(cloudDocRef, function (docSnap) {
+                    if (!docSnap.exists() || !docSnap.data() || !docSnap.data().payload) return;
+                    if (docSnap.metadata && docSnap.metadata.hasPendingWrites) return;
+                    try {
+                        const incoming = JSON.parse(docSnap.data().payload);
+                        applyIncomingState(incoming);
+                    } catch (err) {
+                        console.warn('Ошибка чтения обновления из Firestore:', err);
+                    }
+                }, function (err) {
+                    cloudModeActive = false;
+                    setStorageFooterStatus('Хранилище: localStorage (офлайн / ограничения доступа Firestore)');
+                });
+            } catch (err) {
+                cloudModeActive = false;
+                setStorageFooterStatus('Хранилище: localStorage (офлайн-режим)');
+            }
+        }
+
         async function initFirebaseStorage() {
             try {
-                if (typeof __firebase_config === 'undefined' || !__firebase_config) {
-                    setStorageFooterStatus('Хранилище: localStorage (облако не настроено)');
-                    return;
-                }
-                const firebaseConfig = JSON.parse(__firebase_config);
-                if (!firebaseConfig || !firebaseConfig.apiKey) {
-                    setStorageFooterStatus('Хранилище: localStorage (нет ключа Firebase)');
+                if (!firebaseConfig || !firebaseConfig.apiKey || !firebaseConfig.projectId) {
+                    setStorageFooterStatus('Хранилище: localStorage (нет конфигурации Firebase)');
                     return;
                 }
 
                 const fbApp = initializeApp(firebaseConfig);
                 const fbAuth = getAuth(fbApp);
-                cloudDb = getFirestore(fbApp);
+                const cloudDb = getFirestore(fbApp);
 
-                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
-                    const cred = await signInWithCustomToken(fbAuth, __initial_auth_token);
-                    cloudUser = cred.user;
-                } else {
-                    const cred = await signInAnonymously(fbAuth);
-                    cloudUser = cred.user;
-                }
-
-                if (!cloudUser) return;
-
+                await trySignInQuietly(fbAuth);
                 cloudDocRef = doc(cloudDb, 'artifacts', appId, 'public', 'data', 'nnov_court_state', 'main');
-                cloudModeActive = true;
-                setStorageFooterStatus('Хранилище: Firebase Firestore (общий доступ)');
 
-                const snap = await getDoc(cloudDocRef);
-                if (snap.exists() && snap.data() && snap.data().payload) {
-                    const remoteData = JSON.parse(snap.data().payload);
-                    if (remoteData && Array.isArray(remoteData.users)) {
-                        window.appData = remoteData;
-                        localStorage.setItem(STORAGE_KEY, JSON.stringify(window.appData));
-                        if (window.currentUser) {
-                            const refUser = window.appData.users.find(function (u) { return u.id === window.currentUser.id; });
-                            if (refUser) window.currentUser = refUser;
-                            window.renderNavigation();
-                            window.renderActiveSection();
-                        }
-                    }
-                } else {
-                    await window.syncToCloud();
-                }
+                await connectCloudDoc();
 
-                onSnapshot(cloudDocRef, function (docSnap) {
-                    if (!docSnap.exists() || !docSnap.data() || !docSnap.data().payload) return;
-                    if (docSnap.metadata && docSnap.metadata.hasPendingWrites) return;
-                    try {
-                        const incoming = JSON.parse(docSnap.data().payload);
-                        if (incoming && Array.isArray(incoming.users)) {
-                            window.appData = incoming;
-                            localStorage.setItem(STORAGE_KEY, JSON.stringify(window.appData));
-                            if (window.currentUser) {
-                                const refUser = window.appData.users.find(function (u) { return u.id === window.currentUser.id; });
-                                if (refUser) window.currentUser = refUser;
-                                window.renderNavigation();
-                                window.renderActiveSection();
-                            }
-                        }
-                    } catch (err) {
-                        console.error('Ошибка чтения обновления из Firestore:', err);
-                    }
-                }, function (err) {
-                    console.error('Ошибка подписки Firestore onSnapshot:', err);
-                    setStorageFooterStatus('Хранилище: localStorage (ошибка синхронизации)');
+                window.addEventListener('online', function () {
+                    connectCloudDoc();
                 });
             } catch (err) {
-                console.error('Инициализация Firebase не выполнена, используется localStorage:', err);
                 cloudModeActive = false;
                 setStorageFooterStatus('Хранилище: localStorage (офлайн-режим)');
             }
         }
 
         window.syncToCloud = async function () {
-            if (!cloudModeActive || !cloudDocRef || !cloudUser) return;
+            if (!cloudModeActive || !cloudDocRef) return;
             try {
                 const stateToSave = (window.appData && typeof window.appData === 'object')
                     ? window.appData
                     : {};
                 const serializedPayload = JSON.stringify(stateToSave);
                 if (typeof serializedPayload !== 'string' || !serializedPayload) {
-                    console.warn('Пропуск записи в Firestore: пустой payload');
                     return;
                 }
                 await setDoc(cloudDocRef, {
@@ -788,7 +820,8 @@
                     updatedAt: new Date().toISOString()
                 });
             } catch (err) {
-                console.error('Ошибка записи в Firestore:', err);
+                cloudModeActive = false;
+                setStorageFooterStatus('Хранилище: localStorage (офлайн-режим)');
             }
         };
 
