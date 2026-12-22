@@ -1,0 +1,2708 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нижегородский областной суд — Официальный информационный портал</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-main: #FFFFFF;
+            --bg-sec: #F5F5F5;
+            --bg-hover: #EEF2F6;
+            --navy: #173653;
+            --navy-alt: #294F70;
+            --text-main: #292929;
+            --text-muted: #777777;
+            --border-line: #DCDCDC;
+            --gold: #A99262;
+            --gold-soft: #F7F4EC;
+            --danger: #8B2626;
+            --success: #255C3B;
+        }
+
+        body.night-mode {
+            --bg-main: #0F2337;
+            --bg-sec: #173653;
+            --bg-hover: #1E4366;
+            --navy: #173653;
+            --navy-alt: #3A6A96;
+            --text-main: #ECEFF2;
+            --text-muted: #B0BEC5;
+            --border-line: #2C4E6E;
+            --gold: #C2AA78;
+            --gold-soft: #1C3A57;
+            --danger: #D96B6B;
+            --success: #68B684;
+        }
+
+        * {
+            box-sizing: border-box;
+            border-radius: 0;
+            box-shadow: none;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'PT Sans', Arial, sans-serif;
+            font-size: 15px;
+            line-height: 1.5;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .font-meta {
+            font-family: 'Open Sans', 'PT Sans', Arial, sans-serif;
+        }
+
+        .container-1200 {
+            width: 100%;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        .tabular-nums {
+            font-variant-numeric: tabular-nums;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        .top-utility {
+            background-color: var(--bg-sec);
+            border-bottom: 1px solid var(--border-line);
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .top-utility-inner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding-top: 6px;
+            padding-bottom: 6px;
+        }
+
+        .site-header {
+            background-color: var(--bg-main);
+            border-bottom: 1px solid var(--border-line);
+            padding-top: 14px;
+            padding-bottom: 14px;
+        }
+
+        .header-inner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .brand-lockup {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .brand-title {
+            font-size: 24px;
+            line-height: 1.2;
+            font-weight: 700;
+            color: var(--navy);
+            margin: 0;
+        }
+
+        body.night-mode .brand-title {
+            color: #FFFFFF;
+        }
+
+        .brand-subtitle {
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        .main-nav-wrap {
+            background-color: var(--bg-main);
+            border-bottom: 1px solid var(--border-line);
+        }
+
+        .main-nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: stretch;
+        }
+
+        .nav-item-btn {
+            background: transparent;
+            border: none;
+            border-right: 1px solid var(--border-line);
+            border-bottom: 3px solid transparent;
+            padding: 11px 14px;
+            font-family: 'PT Sans', Arial, sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text-main);
+            cursor: pointer;
+            transition: color 0.15s ease, border-color 0.15s ease;
+        }
+
+        .nav-item-btn:first-child {
+            border-left: 1px solid var(--border-line);
+        }
+
+        .nav-item-btn:hover {
+            color: var(--navy-alt);
+        }
+
+        .nav-item-btn.active {
+            color: var(--navy);
+            border-bottom-color: var(--gold);
+            background-color: var(--bg-sec);
+        }
+
+        body.night-mode .nav-item-btn.active {
+            color: #FFFFFF;
+        }
+
+        .page-heading {
+            font-size: 28px;
+            line-height: 1.25;
+            font-weight: 700;
+            color: var(--navy);
+            margin: 0 0 14px 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border-line);
+        }
+
+        body.night-mode .page-heading {
+            color: #FFFFFF;
+        }
+
+        .section-heading {
+            font-size: 22px;
+            line-height: 1.3;
+            font-weight: 700;
+            color: var(--navy);
+            margin: 0 0 12px 0;
+        }
+
+        body.night-mode .section-heading {
+            color: #FFFFFF;
+        }
+
+        .gov-box {
+            background-color: var(--bg-main);
+            border: 1px solid var(--border-line);
+            padding: 16px 18px;
+        }
+
+        .gov-box-gray {
+            background-color: var(--bg-sec);
+            border: 1px solid var(--border-line);
+            padding: 16px 18px;
+        }
+
+        .btn-gov {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 14px;
+            font-family: 'PT Sans', Arial, sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            border: 1px solid var(--navy);
+            background-color: var(--navy);
+            color: #FFFFFF;
+            cursor: pointer;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        .btn-gov:hover {
+            background-color: var(--navy-alt);
+            border-color: var(--navy-alt);
+        }
+
+        .btn-gov-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 13px;
+            font-family: 'PT Sans', Arial, sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            border: 1px solid var(--border-line);
+            background-color: var(--bg-main);
+            color: var(--navy);
+            cursor: pointer;
+            transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+        }
+
+        body.night-mode .btn-gov-outline {
+            color: #ECEFF2;
+        }
+
+        .btn-gov-outline:hover {
+            border-color: var(--navy-alt);
+            color: var(--navy-alt);
+            background-color: var(--bg-sec);
+        }
+
+        .btn-gov-gold {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 14px;
+            font-family: 'PT Sans', Arial, sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            border: 1px solid var(--gold);
+            background-color: var(--gold-soft);
+            color: var(--navy);
+            cursor: pointer;
+        }
+
+        body.night-mode .btn-gov-gold {
+            color: #FFFFFF;
+        }
+
+        .btn-gov-danger {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 5px 10px;
+            font-family: 'PT Sans', Arial, sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            border: 1px solid var(--danger);
+            background-color: transparent;
+            color: var(--danger);
+            cursor: pointer;
+        }
+
+        .gov-input, .gov-select, .gov-textarea {
+            width: 100%;
+            padding: 8px 10px;
+            font-family: 'PT Sans', Arial, sans-serif;
+            font-size: 14px;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            border: 1px solid var(--border-line);
+        }
+
+        .gov-input:focus, .gov-select:focus, .gov-textarea:focus {
+            outline: 1px solid var(--navy-alt);
+            border-color: var(--navy-alt);
+        }
+
+        .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            border: 1px solid var(--border-line);
+            background-color: var(--bg-main);
+        }
+
+        table.gov-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        table.gov-table th {
+            background-color: var(--bg-sec);
+            color: var(--navy);
+            font-weight: 700;
+            text-align: left;
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border-line);
+            border-right: 1px solid var(--border-line);
+        }
+
+        body.night-mode table.gov-table th {
+            color: #FFFFFF;
+        }
+
+        table.gov-table th:last-child {
+            border-right: none;
+        }
+
+        table.gov-table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid var(--border-line);
+            color: var(--text-main);
+            vertical-align: top;
+        }
+
+        table.gov-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        table.gov-table tr:hover td {
+            background-color: var(--bg-sec);
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        @media (max-width: 960px) {
+            .grid-4, .grid-3 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .grid-4, .grid-3, .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .brand-title {
+                font-size: 20px;
+            }
+            .page-heading {
+                font-size: 24px;
+            }
+        }
+
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(23, 54, 83, 0.55);
+            z-index: 60;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+
+        .modal-panel {
+            background-color: var(--bg-main);
+            border: 1px solid var(--navy);
+            width: 100%;
+            max-width: 720px;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .modal-head {
+            background-color: var(--navy);
+            color: #FFFFFF;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-weight: 700;
+            font-size: 16px;
+        }
+
+        .modal-body {
+            padding: 18px;
+            overflow-y: auto;
+        }
+
+        .calc-box {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 280px;
+            background-color: var(--bg-main);
+            border: 1px solid var(--navy);
+            z-index: 55;
+        }
+
+        .calc-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 4px;
+            padding: 10px;
+        }
+
+        .calc-btn {
+            padding: 9px;
+            font-family: 'PT Sans', Arial, sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            border: 1px solid var(--border-line);
+            background-color: var(--bg-sec);
+            color: var(--text-main);
+            cursor: pointer;
+        }
+
+        .calc-btn:hover {
+            border-color: var(--navy-alt);
+        }
+
+        .toast-stack {
+            position: fixed;
+            bottom: 18px;
+            left: 18px;
+            z-index: 90;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            max-width: 360px;
+        }
+
+        .toast-item {
+            background-color: var(--navy);
+            color: #FFFFFF;
+            border-left: 4px solid var(--gold);
+            padding: 10px 14px;
+            font-size: 13px;
+            font-family: 'Open Sans', Arial, sans-serif;
+        }
+
+        .site-footer {
+            margin-top: auto;
+            background-color: var(--navy);
+            color: #FFFFFF;
+            border-top: 3px solid var(--gold);
+            padding-top: 20px;
+            padding-bottom: 20px;
+            font-size: 13px;
+        }
+
+        .footer-muted {
+            color: #CBD6E2;
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-size: 12px;
+        }
+
+        [contenteditable="true"]:focus {
+            outline: 1px solid var(--navy-alt);
+            background-color: var(--gold-soft);
+        }
+
+        @media print {
+            body * { visibility: hidden; }
+            #print-area, #print-area * { visibility: visible; }
+            #print-area {
+                position: fixed;
+                left: 0;
+                top: 0;
+                width: 100%;
+                background: #FFFFFF !important;
+                color: #292929 !important;
+                border: none !important;
+                padding: 16px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="toast-stack" class="toast-stack"></div>
+
+    <div class="top-utility">
+        <div class="container-1200 top-utility-inner">
+            <div>Нижегородский областной суд — официальный информационный портал</div>
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+                <span id="top-session-info">Вход не выполнен</span>
+                <button type="button" class="btn-gov-outline" style="padding:3px 9px;font-size:12px;" onclick="toggleVisualMode()">
+                    <i data-lucide="contrast" style="width:13px;height:13px;"></i>
+                    <span id="mode-btn-label">Тёмный режим</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <header class="site-header">
+        <div class="container-1200 header-inner">
+            <div class="brand-lockup">
+                <svg viewBox="0 0 84 96" width="54" height="62" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M42 4 L78 18 L74 56 C70 73 57 84 42 91 C27 84 14 73 10 56 L6 18 Z" fill="#173653" stroke="#A99262" stroke-width="3"/>
+                    <path d="M42 11 L70 22 L67 54 C64 68 54 77 42 83 C30 77 20 68 17 54 L14 22 Z" fill="none" stroke="#A99262" stroke-width="1"/>
+                    <line x1="42" y1="24" x2="42" y2="66" stroke="#A99262" stroke-width="2.5"/>
+                    <line x1="29" y1="66" x2="55" y2="66" stroke="#A99262" stroke-width="2.5"/>
+                    <line x1="22" y1="34" x2="62" y2="34" stroke="#A99262" stroke-width="2.2"/>
+                    <path d="M22 34 L16 49 H28 Z" fill="#A99262"/>
+                    <path d="M62 34 L56 49 H68 Z" fill="#A99262"/>
+                    <circle cx="42" cy="22" r="2.8" fill="#A99262"/>
+                </svg>
+                <div>
+                    <h1 class="brand-title">Нижегородский областной суд</h1>
+                    <div class="brand-subtitle">Официальный портал судебного делопроизводства, учёта и подготовки кадров</div>
+                </div>
+            </div>
+
+            <div id="header-actions" class="hidden" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="btn-gov-outline" onclick="copyAccessLink()">
+                    <i data-lucide="link" style="width:15px;height:15px;"></i> Ссылка с кодом
+                </button>
+                <button type="button" class="btn-gov-outline" onclick="exportBackupJson()">
+                    <i data-lucide="download" style="width:15px;height:15px;"></i> Экспорт JSON
+                </button>
+                <button type="button" class="btn-gov-danger" onclick="logoutUser()">
+                    <i data-lucide="log-out" style="width:15px;height:15px;"></i> Выйти
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav id="main-nav-bar" class="main-nav-wrap hidden" aria-label="Основная навигация">
+        <div class="container-1200">
+            <div id="nav-tabs-list" class="main-nav"></div>
+        </div>
+    </nav>
+
+    <section id="auth-view" style="padding-top:36px;padding-bottom:48px;">
+        <div class="container-1200" style="max-width:520px;">
+            <div class="gov-box">
+                <div style="border-bottom:1px solid var(--border-line);padding-bottom:10px;margin-bottom:16px;">
+                    <div class="font-meta" style="font-size:12px;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.04em;">
+                        Авторизация в информационной системе
+                    </div>
+                    <h2 class="section-heading" style="margin-top:4px;margin-bottom:0;">Вход на портал суда</h2>
+                </div>
+
+                <form id="step1-code-form" onsubmit="verifyPortalCode(event)">
+                    <div style="margin-bottom:12px;">
+                        <label for="input-portal-code" style="display:block;font-weight:700;margin-bottom:5px;">
+                            Этап 1. Код доступа к порталу
+                        </label>
+                        <input id="input-portal-code" type="text" class="gov-input" required autocomplete="off" placeholder="Введите код доступа">
+                    </div>
+                    <div id="code-error-msg" class="hidden" style="color:var(--danger);font-size:13px;margin-bottom:10px;font-weight:700;"></div>
+                    <button type="submit" class="btn-gov">
+                        <i data-lucide="key-round" style="width:15px;height:15px;"></i> Проверить код доступа
+                    </button>
+                </form>
+
+                <form id="step2-login-form" class="hidden" onsubmit="loginWithCredentials(event)">
+                    <div class="gov-box-gray" style="padding:8px 12px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:8px;">
+                        <span class="font-meta" style="font-size:12px;font-weight:700;color:var(--success);">Код доступа подтверждён</span>
+                        <button type="button" class="btn-gov-outline" style="padding:3px 8px;font-size:12px;" onclick="resetToStep1()">Изменить код</button>
+                    </div>
+                    <div style="margin-bottom:12px;">
+                        <label for="input-login" style="display:block;font-weight:700;margin-bottom:5px;">Логин пользователя</label>
+                        <input id="input-login" type="text" class="gov-input" required autocomplete="username" placeholder="Введите логин">
+                    </div>
+                    <div style="margin-bottom:12px;">
+                        <label for="input-password" style="display:block;font-weight:700;margin-bottom:5px;">Пароль</label>
+                        <input id="input-password" type="password" class="gov-input" required autocomplete="current-password" placeholder="Введите пароль">
+                    </div>
+                    <div id="login-error-msg" class="hidden" style="color:var(--danger);font-size:13px;margin-bottom:10px;font-weight:700;"></div>
+                    <button type="submit" class="btn-gov">
+                        <i data-lucide="log-in" style="width:15px;height:15px;"></i> Войти в систему
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <main id="portal-main" class="hidden" style="padding-top:24px;padding-bottom:40px;">
+        <div class="container-1200">
+            <h2 id="current-section-title" class="page-heading">Судопроизводство</h2>
+            <div id="section-content"></div>
+        </div>
+    </main>
+
+    <div id="gov-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+        <div class="modal-panel">
+            <div class="modal-head">
+                <span id="modal-title-text">Окно</span>
+                <button type="button" style="background:none;border:none;color:#FFFFFF;cursor:pointer;font-size:18px;font-weight:700;" onclick="closeGovModal()">✕</button>
+            </div>
+            <div id="modal-body-content" class="modal-body"></div>
+        </div>
+    </div>
+
+    <div id="calc-widget" class="calc-box hidden">
+        <div style="background-color:var(--navy);color:#FFFFFF;padding:8px 12px;display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:14px;">
+            <span>Калькулятор</span>
+            <button type="button" style="background:none;border:none;color:#FFFFFF;cursor:pointer;font-weight:700;" onclick="toggleCalculatorWidget()">✕</button>
+        </div>
+        <div style="padding:10px 10px 0 10px;">
+            <div id="calc-screen" class="tabular-nums" style="background-color:var(--bg-sec);border:1px solid var(--border-line);padding:8px 10px;text-align:right;font-size:18px;font-weight:700;overflow-x:auto;">0</div>
+        </div>
+        <div class="calc-grid">
+            <button type="button" class="calc-btn" onclick="pressCalc('C')">C</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('DEL')">⌫</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('%')">%</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('/')">÷</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('7')">7</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('8')">8</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('9')">9</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('*')">×</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('4')">4</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('5')">5</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('6')">6</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('-')">−</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('1')">1</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('2')">2</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('3')">3</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('+')">+</button>
+            <button type="button" class="calc-btn" style="grid-column:span 2;" onclick="pressCalc('0')">0</button>
+            <button type="button" class="calc-btn" onclick="pressCalc('.')">,</button>
+            <button type="button" class="calc-btn" style="background-color:var(--navy);color:#FFFFFF;" onclick="pressCalc('=')">=</button>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container-1200" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;">
+            <div>
+                <div style="font-weight:700;font-size:15px;">Нижегородский областной суд</div>
+                <div class="footer-muted">603004, г. Нижний Новгород • Взаимодействие с НГУП им. А. А. Краевского</div>
+            </div>
+            <div class="footer-muted" style="text-align:right;">
+                <div id="footer-storage-mode">Хранилище: localStorage (ожидает конфигурацию Firebase)</div>
+                <div id="footer-code-hint">Код доступа активен</div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, getDoc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        const STORAGE_KEY = 'nnov_oblast_court_portal_v3';
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'nnov-court-portal';
+
+        let cloudDb = null;
+        let cloudUser = null;
+        let cloudDocRef = null;
+        let cloudModeActive = false;
+
+        function setStorageFooterStatus(text) {
+            const el = document.getElementById('footer-storage-mode');
+            if (el) el.textContent = text;
+        }
+
+        async function initFirebaseStorage() {
+            try {
+                if (typeof __firebase_config === 'undefined' || !__firebase_config) {
+                    setStorageFooterStatus('Хранилище: localStorage (облако не настроено)');
+                    return;
+                }
+                const firebaseConfig = JSON.parse(__firebase_config);
+                if (!firebaseConfig || !firebaseConfig.apiKey) {
+                    setStorageFooterStatus('Хранилище: localStorage (нет ключа Firebase)');
+                    return;
+                }
+
+                const fbApp = initializeApp(firebaseConfig);
+                const fbAuth = getAuth(fbApp);
+                cloudDb = getFirestore(fbApp);
+
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    const cred = await signInWithCustomToken(fbAuth, __initial_auth_token);
+                    cloudUser = cred.user;
+                } else {
+                    const cred = await signInAnonymously(fbAuth);
+                    cloudUser = cred.user;
+                }
+
+                if (!cloudUser) return;
+
+                cloudDocRef = doc(cloudDb, 'artifacts', appId, 'public', 'data', 'nnov_court_state', 'main');
+                cloudModeActive = true;
+                setStorageFooterStatus('Хранилище: Firebase Firestore (общий доступ)');
+
+                const snap = await getDoc(cloudDocRef);
+                if (snap.exists() && snap.data() && snap.data().payload) {
+                    const remoteData = JSON.parse(snap.data().payload);
+                    if (remoteData && Array.isArray(remoteData.users)) {
+                        window.appData = remoteData;
+                        localStorage.setItem(STORAGE_KEY, JSON.stringify(window.appData));
+                        if (window.currentUser) {
+                            const refUser = window.appData.users.find(function (u) { return u.id === window.currentUser.id; });
+                            if (refUser) window.currentUser = refUser;
+                            window.renderNavigation();
+                            window.renderActiveSection();
+                        }
+                    }
+                } else {
+                    await window.syncToCloud();
+                }
+
+                onSnapshot(cloudDocRef, function (docSnap) {
+                    if (!docSnap.exists() || !docSnap.data() || !docSnap.data().payload) return;
+                    if (docSnap.metadata && docSnap.metadata.hasPendingWrites) return;
+                    try {
+                        const incoming = JSON.parse(docSnap.data().payload);
+                        if (incoming && Array.isArray(incoming.users)) {
+                            window.appData = incoming;
+                            localStorage.setItem(STORAGE_KEY, JSON.stringify(window.appData));
+                            if (window.currentUser) {
+                                const refUser = window.appData.users.find(function (u) { return u.id === window.currentUser.id; });
+                                if (refUser) window.currentUser = refUser;
+                                window.renderNavigation();
+                                window.renderActiveSection();
+                            }
+                        }
+                    } catch (err) {
+                        console.error('Ошибка чтения обновления из Firestore:', err);
+                    }
+                }, function (err) {
+                    console.error('Ошибка подписки Firestore onSnapshot:', err);
+                    setStorageFooterStatus('Хранилище: localStorage (ошибка синхронизации)');
+                });
+            } catch (err) {
+                console.error('Инициализация Firebase не выполнена, используется localStorage:', err);
+                cloudModeActive = false;
+                setStorageFooterStatus('Хранилище: localStorage (офлайн-режим)');
+            }
+        }
+
+        window.syncToCloud = async function () {
+            if (!cloudModeActive || !cloudDocRef || !cloudUser) return;
+            try {
+                const stateToSave = (window.appData && typeof window.appData === 'object')
+                    ? window.appData
+                    : {};
+                const serializedPayload = JSON.stringify(stateToSave);
+                if (typeof serializedPayload !== 'string' || !serializedPayload) {
+                    console.warn('Пропуск записи в Firestore: пустой payload');
+                    return;
+                }
+                await setDoc(cloudDocRef, {
+                    payload: serializedPayload,
+                    updatedAt: new Date().toISOString()
+                });
+            } catch (err) {
+                console.error('Ошибка записи в Firestore:', err);
+            }
+        };
+
+        initFirebaseStorage();
+    </script>
+
+    <script>
+        const STORAGE_KEY = 'nnov_oblast_court_portal_v3';
+
+        const ROLES = [
+            'Основатель',
+            'Председатель областного суда',
+            'Заместитель председателя областного суда',
+            'Судья',
+            'Помощник судьи'
+        ];
+
+        const PERMISSION_KEYS = [
+            { key: 'overview', label: 'Главная / Сводка' },
+            { key: 'cases', label: 'Судопроизводство' },
+            { key: 'requests', label: 'Реестр запросов' },
+            { key: 'accounting', label: 'Бухгалтерия' },
+            { key: 'reprimands', label: 'Выговоры' },
+            { key: 'docs', label: 'Документация' },
+            { key: 'ngup', label: 'НГУП им. А. А. Краевского' },
+            { key: 'logs', label: 'Журнал событий' },
+            { key: 'access', label: 'Пользователи и доступы' }
+        ];
+
+        function createDefaultData() {
+            return {
+                accessCode: 'NNOV-2026',
+                users: [
+                    {
+                        id: 'usr-founder',
+                        login: 'Фирсов А. В.',
+                        password: '13092009',
+                        role: 'Основатель',
+                        active: true,
+                        permissions: PERMISSION_KEYS.map(function (p) { return p.key; })
+                    },
+                    {
+                        id: 'usr-chair',
+                        login: 'Соколов В. Н.',
+                        password: 'court2026',
+                        role: 'Председатель областного суда',
+                        active: true,
+                        permissions: ['overview', 'cases', 'requests', 'accounting', 'reprimands', 'docs', 'ngup', 'logs', 'access']
+                    },
+                    {
+                        id: 'usr-deputy',
+                        login: 'Волкова Е. М.',
+                        password: 'court2026',
+                        role: 'Заместитель председателя областного суда',
+                        active: true,
+                        permissions: ['overview', 'cases', 'requests', 'reprimands', 'docs', 'ngup', 'logs']
+                    },
+                    {
+                        id: 'usr-judge',
+                        login: 'Морозов А. С.',
+                        password: 'judge2026',
+                        role: 'Судья',
+                        active: true,
+                        permissions: ['overview', 'cases', 'requests', 'docs', 'ngup']
+                    },
+                    {
+                        id: 'usr-assistant',
+                        login: 'Лебедева О. И.',
+                        password: 'assist2026',
+                        role: 'Помощник судьи',
+                        active: true,
+                        permissions: ['overview', 'cases', 'requests', 'docs', 'ngup']
+                    }
+                ],
+                cases: [
+                    {
+                        id: 'case-1',
+                        proceeding: 'Административное судопроизводство',
+                        recordKind: 'Административное дело',
+                        number: '12а-318/2026',
+                        date: '2026-12-08',
+                        parties: 'ООО «ВолгаСтрой» / Администрация г. Н. Новгорода',
+                        judge: 'Морозов А. С.',
+                        status: 'В производстве',
+                        summary: 'Оспаривание предписания органа государственного контроля',
+                        fileName: 'Opredelenie_12a_318.pdf',
+                        fileData: null
+                    },
+                    {
+                        id: 'case-2',
+                        proceeding: 'Уголовное производство',
+                        recordKind: 'Уголовное дело',
+                        number: '1-104/2026',
+                        date: '2026-12-11',
+                        parties: 'Громов Д. К. (обвиняемый по ч. 2 ст. 162 УК РФ)',
+                        judge: 'Соколов В. Н.',
+                        status: 'Назначено слушание',
+                        summary: 'Рассмотрение уголовного дела по существу коллегией/судьёй',
+                        fileName: null,
+                        fileData: null
+                    },
+                    {
+                        id: 'case-3',
+                        proceeding: 'Апелляционное производство',
+                        recordKind: 'Исковое заявление (апелляция)',
+                        number: '33-6920/2026',
+                        date: '2026-12-16',
+                        parties: 'Истец: Орлова Т. П. — Ответчик: ПАО «Энергосбыт»',
+                        judge: 'Волкова Е. М.',
+                        status: 'Рассмотрено',
+                        summary: 'Апелляционная жалоба на решение районного суда по гражданскому иску',
+                        fileName: 'Apellyacionnoe_opredelenie.pdf',
+                        fileData: null
+                    }
+                ],
+                requests: [
+                    {
+                        id: 'req-1',
+                        sender: 'Морозов А. С.',
+                        recipient: 'УФНС России по Нижегородской области',
+                        sentDate: '2026-12-12',
+                        requestText: 'Запрос сведений о финансово-хозяйственной деятельности по делу № 12а-318/2026',
+                        responseText: 'Ответ получен: выписка из ЕГРЮЛ и справка о расчётах направлены в суд.',
+                        status: 'Ответ получен',
+                        fileName: 'Otvet_UFNS_318.pdf',
+                        fileData: null
+                    }
+                ],
+                accounting: [
+                    {
+                        id: 'acc-1',
+                        category: 'income',
+                        amount: 1250000,
+                        date: '2026-12-01',
+                        title: 'Целевое финансирование деятельности суда',
+                        person: 'Фирсов А. В.'
+                    },
+                    {
+                        id: 'acc-2',
+                        category: 'bonus',
+                        amount: 145000,
+                        date: '2026-12-14',
+                        title: 'Выплата премий по итогам квартала',
+                        person: 'Соколов В. Н.'
+                    },
+                    {
+                        id: 'acc-3',
+                        category: 'expense',
+                        amount: 38500,
+                        date: '2026-12-19',
+                        title: 'Приобретение расходных материалов и архивных коробов',
+                        person: 'Волкова Е. М.'
+                    }
+                ],
+                reprimands: [
+                    {
+                        id: 'rep-1',
+                        employee: 'Лебедева О. И.',
+                        date: '2026-12-07',
+                        orderNum: 'Пр-48/2026',
+                        reason: 'Нарушение установленного срока формирования проекта сопроводительного письма',
+                        issuedBy: 'Соколов В. Н.',
+                        status: 'Действует',
+                        fileName: null,
+                        fileData: null
+                    }
+                ],
+                docs: [
+                    {
+                        id: 'doc-1',
+                        title: 'Регламент организации делопроизводства в Нижегородском областном суде',
+                        docNumber: 'РГ-01/2026',
+                        date: '2026-01-15',
+                        author: 'Фирсов А. В.',
+                        fileName: 'Reglament_deloproizvodstva.pdf',
+                        fileData: null
+                    }
+                ],
+                ngup: [
+                    {
+                        id: 'ngup-1',
+                        subtab: 'materials',
+                        type: 'word',
+                        title: 'Методические рекомендации по оформлению судебных актов',
+                        date: '2026-12-04',
+                        author: 'Фирсов А. В.',
+                        htmlContent: '<p><strong>1. Вводная часть судебного акта</strong> должна содержать наименование суда, дату и место вынесения, состав суда и сведения о сторонах.</p><p><strong>2. Мотивировочная часть</strong> включает установленные судом обстоятельства дела и нормы права.</p>',
+                        fileName: null,
+                        fileData: null
+                    },
+                    {
+                        id: 'ngup-2',
+                        subtab: 'lectures',
+                        type: 'table',
+                        title: 'Расписание учебных занятий НГУП им. А. А. Краевского',
+                        date: '2026-12-09',
+                        author: 'Волкова Е. М.',
+                        rows: [
+                            ['Дата', 'Дисциплина / Лекция', 'Аудитория / Формат'],
+                            ['24.12.2026', 'Административное судопроизводство (КАС РФ)', 'Ауд. 204'],
+                            ['26.12.2026', 'Особенности апелляционного обжалования', 'Ауд. 112']
+                        ]
+                    },
+                    {
+                        id: 'ngup-3',
+                        subtab: 'exams',
+                        type: 'test',
+                        title: 'Экзаменационный тест по судоустройству и процессу',
+                        date: '2026-12-15',
+                        author: 'Морозов А. С.',
+                        questions: [
+                            {
+                                question: 'Какой общий срок подачи апелляционной жалобы установлен по гражданским делам?',
+                                options: ['Десять дней', 'Один месяц', 'Три месяца'],
+                                correctIndex: 1
+                            },
+                            {
+                                question: 'Какой документ выносит суд апелляционной инстанции по итогам рассмотрения жалобы?',
+                                options: ['Апелляционное определение', 'Судебный приказ', 'Протест'],
+                                correctIndex: 0
+                            }
+                        ]
+                    }
+                ],
+                logs: [
+                    {
+                        id: 'log-init',
+                        timestamp: new Date().toISOString(),
+                        actor: 'Система',
+                        section: 'Портал',
+                        details: 'Инициализирована база данных информационного портала суда'
+                    }
+                ]
+            };
+        }
+
+        let appData = loadPortalData();
+        let currentUser = null;
+        let codeVerified = false;
+        let activeTab = 'overview';
+        let activeProceedingFilter = 'Все';
+        let activeNgupSubtab = 'materials';
+        let logSectionFilter = 'Все';
+        let calcExpr = '0';
+
+        function loadPortalData() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    if (parsed && Array.isArray(parsed.users) && parsed.users.length > 0) {
+                        return parsed;
+                    }
+                }
+            } catch (err) {
+                console.error('Ошибка чтения данных из localStorage:', err);
+            }
+            return createDefaultData();
+        }
+
+        function savePortalData() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
+                if (typeof window.syncToCloud === 'function') {
+                    window.syncToCloud();
+                }
+            } catch (err) {
+                showToast('Превышен объём localStorage. Прикрепите файл меньшего размера.');
+            }
+        }
+
+        function recordEvent(section, details) {
+            const actorName = currentUser ? (currentUser.login + ' [' + currentUser.role + ']') : 'Неавторизованный пользователь';
+            appData.logs.unshift({
+                id: 'log-' + Date.now() + '-' + Math.floor(Math.random() * 10000),
+                timestamp: new Date().toISOString(),
+                actor: actorName,
+                section: section,
+                details: details
+            });
+            if (appData.logs.length > 800) {
+                appData.logs.pop();
+            }
+            savePortalData();
+        }
+
+        function formatRubles(value) {
+            const num = Number(value) || 0;
+            const fixed = num.toFixed(2);
+            const parts = fixed.split('.');
+            parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+            return parts[0] + ',' + parts[1] + ' ₽';
+        }
+
+        function formatIntSpaces(value) {
+            const num = Math.round(Number(value) || 0);
+            return String(num).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+        }
+
+        function formatRuDate(dateStr) {
+            if (!dateStr) return '—';
+            const d = new Date(dateStr);
+            if (isNaN(d.getTime())) return String(dateStr);
+            return d.toLocaleDateString('ru-RU');
+        }
+
+        function formatRuDateTime(isoStr) {
+            const d = new Date(isoStr);
+            if (isNaN(d.getTime())) return String(isoStr);
+            return d.toLocaleString('ru-RU', {
+                day: '2-digit',
+                month: '2-digit',
+                year: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit'
+            });
+        }
+
+        function escapeText(str) {
+            return String(str == null ? '' : str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function showToast(msg) {
+            const stack = document.getElementById('toast-stack');
+            const item = document.createElement('div');
+            item.className = 'toast-item';
+            item.textContent = msg;
+            stack.appendChild(item);
+            setTimeout(function () {
+                if (item.parentNode) item.parentNode.removeChild(item);
+            }, 3400);
+        }
+
+        function syncIcons() {
+            if (window.lucide && typeof window.lucide.createIcons === 'function') {
+                window.lucide.createIcons();
+            }
+        }
+
+        function readAttachedFile(inputId, callback) {
+            const el = document.getElementById(inputId);
+            if (!el || !el.files || !el.files[0]) {
+                callback(null, null);
+                return;
+            }
+            const file = el.files[0];
+            if (file.size > 1400 * 1024) {
+                showToast('Файл превышает 1,4 МБ: сохранена регистрационная запись с именем файла.');
+                callback(file.name, null);
+                return;
+            }
+            const reader = new FileReader();
+            reader.onload = function () {
+                callback(file.name, reader.result);
+            };
+            reader.onerror = function () {
+                callback(file.name, null);
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function triggerFileDownload(fileName, fileData) {
+            if (!fileName) {
+                showToast('Файл не прикреплён.');
+                return;
+            }
+            if (fileData) {
+                const link = document.createElement('a');
+                link.href = fileData;
+                link.download = fileName;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            } else {
+                showToast('Прикреплён файл: ' + fileName + ' (зарегистрирован без двоичного содержимого).');
+            }
+        }
+
+        function toggleVisualMode() {
+            const isNight = document.body.classList.toggle('night-mode');
+            const label = document.getElementById('mode-btn-label');
+            if (label) {
+                label.textContent = isNight ? 'Белый режим' : 'Тёмный режим';
+            }
+            recordEvent('Интерфейс', 'Переключён визуальный режим: ' + (isNight ? 'тёмно-синий' : 'белый официальный'));
+        }
+
+        function copyAccessLink() {
+            const url = new URL(window.location.href);
+            url.searchParams.set('access_code', appData.accessCode);
+            const helper = document.createElement('textarea');
+            helper.value = url.toString();
+            document.body.appendChild(helper);
+            helper.select();
+            document.execCommand('copy');
+            document.body.removeChild(helper);
+            showToast('Ссылка доступа с кодом скопирована в буфер обмена.');
+            recordEvent('Доступы', 'Скопирована ссылка доступа к порталу');
+        }
+
+        function exportBackupJson() {
+            const blob = new Blob([JSON.stringify(appData, null, 2)], { type: 'application/json' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'nnov_court_backup_' + new Date().toISOString().slice(0, 10) + '.json';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            recordEvent('Система', 'Выполнен экспорт резервной копии в JSON');
+            showToast('Резервная копия JSON выгружена.');
+        }
+
+        function importBackupJson(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function () {
+                try {
+                    const imported = JSON.parse(reader.result);
+                    if (!imported || !Array.isArray(imported.users)) {
+                        showToast('Некорректный формат файла резервной копии.');
+                        return;
+                    }
+                    appData = imported;
+                    savePortalData();
+                    recordEvent('Система', 'Выполнен импорт данных из файла ' + file.name);
+                    showToast('Данные успешно импортированы.');
+                    renderNavigation();
+                    renderActiveSection();
+                } catch (err) {
+                    showToast('Ошибка при разборе файла JSON.');
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function resetDemoData() {
+            appData = createDefaultData();
+            savePortalData();
+            showToast('Данные сброшены к исходному состоянию.');
+            if (currentUser) {
+                const updatedUser = appData.users.find(function (u) { return u.id === currentUser.id; });
+                currentUser = updatedUser || appData.users[0];
+                renderNavigation();
+                renderActiveSection();
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', function () {
+            const params = new URLSearchParams(window.location.search);
+            const codeParam = params.get('access_code') || params.get('code');
+            if (codeParam) {
+                const codeInput = document.getElementById('input-portal-code');
+                if (codeInput) codeInput.value = codeParam;
+            }
+            syncIcons();
+        });
+
+        function verifyPortalCode(e) {
+            e.preventDefault();
+            const enteredCode = document.getElementById('input-portal-code').value.trim();
+            const errBox = document.getElementById('code-error-msg');
+
+            if (enteredCode !== appData.accessCode) {
+                errBox.textContent = 'Указан неверный код доступа к порталу.';
+                errBox.classList.remove('hidden');
+                recordEvent('Авторизация', 'Неудачная проверка кода доступа');
+                return;
+            }
+
+            errBox.classList.add('hidden');
+            codeVerified = true;
+            recordEvent('Авторизация', 'Код доступа к порталу успешно проверен');
+            document.getElementById('step1-code-form').classList.add('hidden');
+            document.getElementById('step2-login-form').classList.remove('hidden');
+            document.getElementById('input-login').focus();
+            syncIcons();
+        }
+
+        function resetToStep1() {
+            codeVerified = false;
+            document.getElementById('step2-login-form').classList.add('hidden');
+            document.getElementById('step1-code-form').classList.remove('hidden');
+            document.getElementById('login-error-msg').classList.add('hidden');
+            document.getElementById('input-password').value = '';
+        }
+
+        function loginWithCredentials(e) {
+            e.preventDefault();
+            if (!codeVerified) {
+                resetToStep1();
+                return;
+            }
+            const loginVal = document.getElementById('input-login').value.trim();
+            const passVal = document.getElementById('input-password').value;
+            const errBox = document.getElementById('login-error-msg');
+
+            const found = appData.users.find(function (u) {
+                return u.login === loginVal && u.password === passVal;
+            });
+
+            if (!found) {
+                errBox.textContent = 'Неверный логин или пароль.';
+                errBox.classList.remove('hidden');
+                recordEvent('Авторизация', 'Неудачная попытка входа под логином: ' + loginVal);
+                return;
+            }
+
+            if (found.active === false) {
+                errBox.textContent = 'Учётная запись отключена администратором.';
+                errBox.classList.remove('hidden');
+                return;
+            }
+
+            errBox.classList.add('hidden');
+            currentUser = found;
+            document.getElementById('auth-view').classList.add('hidden');
+            document.getElementById('main-nav-bar').classList.remove('hidden');
+            document.getElementById('portal-main').classList.remove('hidden');
+            document.getElementById('header-actions').classList.remove('hidden');
+            document.getElementById('top-session-info').textContent = currentUser.login + ' (' + currentUser.role + ')';
+            document.getElementById('footer-code-hint').textContent = 'Действующий код доступа: ' + appData.accessCode;
+
+            recordEvent('Авторизация', 'Вход в систему выполнен успешно');
+
+            const allowed = getAllowedSections(currentUser);
+            activeTab = allowed.length > 0 ? allowed[0].key : 'overview';
+            renderNavigation();
+            renderActiveSection();
+            showToast('Вы вошли как ' + currentUser.login + '.');
+        }
+
+        function logoutUser() {
+            recordEvent('Авторизация', 'Выход из портала');
+            currentUser = null;
+            codeVerified = false;
+            document.getElementById('portal-main').classList.add('hidden');
+            document.getElementById('main-nav-bar').classList.add('hidden');
+            document.getElementById('header-actions').classList.add('hidden');
+            document.getElementById('auth-view').classList.remove('hidden');
+            document.getElementById('step2-login-form').classList.add('hidden');
+            document.getElementById('step1-code-form').classList.remove('hidden');
+            document.getElementById('input-password').value = '';
+            document.getElementById('top-session-info').textContent = 'Вход не выполнен';
+        }
+
+        function getAllowedSections(user) {
+            if (!user) return [];
+            if (user.role === 'Основатель') return PERMISSION_KEYS;
+            const perms = Array.isArray(user.permissions) ? user.permissions : [];
+            return PERMISSION_KEYS.filter(function (p) {
+                return perms.indexOf(p.key) !== -1;
+            });
+        }
+
+        function hasPermission(key) {
+            if (!currentUser) return false;
+            if (currentUser.role === 'Основатель') return true;
+            return Array.isArray(currentUser.permissions) && currentUser.permissions.indexOf(key) !== -1;
+        }
+
+        function renderNavigation() {
+            const navContainer = document.getElementById('nav-tabs-list');
+            navContainer.innerHTML = '';
+            const allowed = getAllowedSections(currentUser);
+
+            allowed.forEach(function (sec) {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'nav-item-btn' + (activeTab === sec.key ? ' active' : '');
+                btn.textContent = sec.label;
+                btn.onclick = function () {
+                    activeTab = sec.key;
+                    renderNavigation();
+                    renderActiveSection();
+                };
+                navContainer.appendChild(btn);
+            });
+        }
+
+        function renderActiveSection() {
+            const titleEl = document.getElementById('current-section-title');
+            const contentEl = document.getElementById('section-content');
+            const meta = PERMISSION_KEYS.find(function (p) { return p.key === activeTab; });
+            titleEl.textContent = meta ? meta.label : 'Портал';
+
+            if (!hasPermission(activeTab)) {
+                contentEl.innerHTML = '<div class="gov-box-gray">Недостаточно прав для просмотра этого раздела.</div>';
+                return;
+            }
+
+            if (activeTab === 'overview') renderOverviewSection(contentEl);
+            else if (activeTab === 'cases') renderCasesSection(contentEl);
+            else if (activeTab === 'requests') renderRequestsSection(contentEl);
+            else if (activeTab === 'accounting') renderAccountingSection(contentEl);
+            else if (activeTab === 'reprimands') renderReprimandsSection(contentEl);
+            else if (activeTab === 'docs') renderDocsSection(contentEl);
+            else if (activeTab === 'ngup') renderNgupSection(contentEl);
+            else if (activeTab === 'logs') renderLogsSection(contentEl);
+            else if (activeTab === 'access') renderAccessSection(contentEl);
+
+            syncIcons();
+        }
+
+        function renderOverviewSection(container) {
+            const totalIncome = appData.accounting
+                .filter(function (a) { return a.category === 'income'; })
+                .reduce(function (acc, a) { return acc + Number(a.amount || 0); }, 0);
+            const totalBonus = appData.accounting
+                .filter(function (a) { return a.category === 'bonus'; })
+                .reduce(function (acc, a) { return acc + Number(a.amount || 0); }, 0);
+            const totalExpense = appData.accounting
+                .filter(function (a) { return a.category === 'expense'; })
+                .reduce(function (acc, a) { return acc + Number(a.amount || 0); }, 0);
+            const balance = totalIncome - totalBonus - totalExpense;
+            const activeReprimandsCount = appData.reprimands.filter(function (r) { return r.status === 'Действует'; }).length;
+            const openRequestsCount = appData.requests.filter(function (r) { return r.status !== 'Ответ получен'; }).length;
+
+            const recentCasesHtml = appData.cases.slice(0, 4).map(function (c) {
+                return '<div style="padding:8px 0;border-bottom:1px solid var(--border-line);display:flex;justify-content:space-between;gap:8px;">' +
+                    '<div><strong>' + escapeText(c.number) + '</strong> — ' + escapeText(c.parties) + '<div class="font-meta" style="font-size:12px;color:var(--text-muted);">' + escapeText(c.proceeding) + ' • ' + formatRuDate(c.date) + '</div></div>' +
+                    '<div class="font-meta" style="font-size:12px;font-weight:700;white-space:nowrap;">' + escapeText(c.status) + '</div>' +
+                '</div>';
+            }).join('') || '<div class="font-meta" style="font-size:13px;color:var(--text-muted);">Дела отсутствуют.</div>';
+
+            const recentLogsHtml = appData.logs.slice(0, 5).map(function (l) {
+                return '<div style="padding:7px 0;border-bottom:1px solid var(--border-line);font-size:13px;">' +
+                    '<span class="font-meta" style="font-size:12px;color:var(--text-muted);">' + formatRuDateTime(l.timestamp) + ' • ' + escapeText(l.section) + '</span>' +
+                    '<div>' + escapeText(l.details) + ' <span class="font-meta" style="font-size:12px;color:var(--text-muted);">(' + escapeText(l.actor) + ')</span></div>' +
+                '</div>';
+            }).join('') || '<div class="font-meta" style="font-size:13px;color:var(--text-muted);">Событий пока нет.</div>';
+
+            container.innerHTML =
+                '<div class="grid-4" style="margin-bottom:18px;">' +
+                    '<div class="gov-box-gray"><div class="font-meta" style="font-size:12px;color:var(--text-muted);">Дел и заявлений в учёте</div><div class="tabular-nums" style="font-size:22px;font-weight:700;margin-top:4px;">' + formatIntSpaces(appData.cases.length) + '</div></div>' +
+                    '<div class="gov-box-gray"><div class="font-meta" style="font-size:12px;color:var(--text-muted);">Запросов без ответа</div><div class="tabular-nums" style="font-size:22px;font-weight:700;margin-top:4px;">' + formatIntSpaces(openRequestsCount) + ' из ' + formatIntSpaces(appData.requests.length) + '</div></div>' +
+                    '<div class="gov-box-gray"><div class="font-meta" style="font-size:12px;color:var(--text-muted);">Действующих выговоров</div><div class="tabular-nums" style="font-size:22px;font-weight:700;margin-top:4px;">' + formatIntSpaces(activeReprimandsCount) + '</div></div>' +
+                    '<div class="gov-box"><div class="font-meta" style="font-size:12px;color:var(--text-muted);">Остаток по бухгалтерии</div><div class="tabular-nums" style="font-size:20px;font-weight:700;margin-top:4px;">' + formatRubles(balance) + '</div></div>' +
+                '</div>' +
+                '<div class="grid-2">' +
+                    '<div class="gov-box">' +
+                        '<h3 class="section-heading">Последние записи судопроизводства</h3>' +
+                        recentCasesHtml +
+                        '<div style="margin-top:12px;"><button type="button" class="btn-gov-outline" onclick="activeTab=\'cases\';renderNavigation();renderActiveSection();">Перейти в судопроизводство</button></div>' +
+                    '</div>' +
+                    '<div class="gov-box">' +
+                        '<h3 class="section-heading">Последние события журнала</h3>' +
+                        recentLogsHtml +
+                        '<div style="margin-top:12px;"><button type="button" class="btn-gov-outline" onclick="activeTab=\'logs\';renderNavigation();renderActiveSection();">Открыть журнал событий</button></div>' +
+                    '</div>' +
+                '</div>';
+        }
+
+        function openGovModal(title, bodyHtml) {
+            document.getElementById('modal-title-text').textContent = title;
+            document.getElementById('modal-body-content').innerHTML = bodyHtml;
+            document.getElementById('gov-modal').classList.remove('hidden');
+            syncIcons();
+        }
+
+        function closeGovModal() {
+            document.getElementById('gov-modal').classList.add('hidden');
+            document.getElementById('modal-body-content').innerHTML = '';
+        }
+
+        function renderCasesSection(container) {
+            const filters = [
+                'Все',
+                'Административное судопроизводство',
+                'Уголовное производство',
+                'Апелляционное производство'
+            ];
+
+            const filterButtons = filters.map(function (f) {
+                const cls = activeProceedingFilter === f ? 'btn-gov' : 'btn-gov-outline';
+                return '<button type="button" class="' + cls + '" onclick="selectProceedingFilter(\'' + escapeText(f) + '\')">' + escapeText(f) + '</button>';
+            }).join('');
+
+            const visibleCases = activeProceedingFilter === 'Все'
+                ? appData.cases
+                : appData.cases.filter(function (c) { return c.proceeding === activeProceedingFilter; });
+
+            const rowsHtml = visibleCases.length === 0
+                ? '<tr><td colspan="7" style="text-align:center;color:var(--text-muted);padding:20px;">Записи по выбранному фильтру отсутствуют.</td></tr>'
+                : visibleCases.map(function (c) {
+                    const fileControl = c.fileName
+                        ? '<button type="button" class="btn-gov-outline" style="padding:3px 8px;font-size:12px;" onclick="downloadCaseAttachment(\'' + c.id + '\')"><i data-lucide="paperclip" style="width:13px;height:13px;"></i> ' + escapeText(c.fileName) + '</button>'
+                        : '<span class="font-meta" style="font-size:12px;color:var(--text-muted);">Нет файла</span>';
+                    return '<tr>' +
+                        '<td class="font-meta" style="font-weight:700;white-space:nowrap;">' + escapeText(c.number) + '</td>' +
+                        '<td style="white-space:nowrap;">' + formatRuDate(c.date) + '</td>' +
+                        '<td>' + escapeText(c.proceeding) + '<div class="font-meta" style="font-size:12px;color:var(--text-muted);">' + escapeText(c.recordKind || '') + '</div></td>' +
+                        '<td><strong>' + escapeText(c.parties) + '</strong><div class="font-meta" style="font-size:12px;color:var(--text-muted);">' + escapeText(c.summary) + '</div></td>' +
+                        '<td>' + escapeText(c.judge) + '<div class="font-meta" style="font-size:12px;color:var(--text-muted);">' + escapeText(c.status) + '</div></td>' +
+                        '<td>' + fileControl + '</td>' +
+                        '<td style="white-space:nowrap;">' +
+                            '<button type="button" class="btn-gov-outline" style="padding:4px 9px;font-size:12px;margin-right:4px;" onclick="openCaseEditor(\'' + c.id + '\')">Изменить</button>' +
+                            '<button type="button" class="btn-gov-danger" onclick="removeCaseRecord(\'' + c.id + '\')">Удалить</button>' +
+                        '</td>' +
+                    '</tr>';
+                }).join('');
+
+            container.innerHTML =
+                '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px;">' +
+                    '<div style="display:flex;flex-wrap:wrap;gap:6px;">' + filterButtons + '</div>' +
+                    '<button type="button" class="btn-gov" onclick="openCaseEditor()"><i data-lucide="plus" style="width:15px;height:15px;"></i> Добавить дело / заявление</button>' +
+                '</div>' +
+                '<div class="table-wrap">' +
+                    '<table class="gov-table">' +
+                        '<thead><tr>' +
+                            '<th>№ дела</th><th>Дата</th><th>Вид производства</th><th>Стороны и предмет</th><th>Судья / Статус</th><th>Вложение</th><th>Действия</th>' +
+                        '</tr></thead>' +
+                        '<tbody>' + rowsHtml + '</tbody>' +
+                    '</table>' +
+                '</div>';
+        }
+
+        function selectProceedingFilter(filterName) {
+            activeProceedingFilter = filterName;
+            renderActiveSection();
+        }
+
+        function openCaseEditor(caseId) {
+            const item = caseId
+                ? appData.cases.find(function (c) { return c.id === caseId; })
+                : {
+                    proceeding: activeProceedingFilter !== 'Все' ? activeProceedingFilter : 'Административное судопроизводство',
+                    recordKind: 'Исковое заявление',
+                    number: '',
+                    date: new Date().toISOString().slice(0, 10),
+                    parties: '',
+                    judge: currentUser.login,
+                    status: 'В производстве',
+                    summary: '',
+                    fileName: null,
+                    fileData: null
+                };
+
+            openGovModal(caseId ? 'Редактирование дела / заявления' : 'Регистрация дела / заявления',
+                '<form onsubmit="saveCaseRecord(event, \'' + (caseId || '') + '\')">' +
+                    '<div class="grid-2" style="margin-bottom:12px;">' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Вид производства</label>' +
+                        '<select id="cf-proc" class="gov-select">' +
+                            '<option' + (item.proceeding === 'Административное судопроизводство' ? ' selected' : '') + '>Административное судопроизводство</option>' +
+                            '<option' + (item.proceeding === 'Уголовное производство' ? ' selected' : '') + '>Уголовное производство</option>' +
+                            '<option' + (item.proceeding === 'Апелляционное производство' ? ' selected' : '') + '>Апелляционное производство</option>' +
+                        '</select></div>' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Категория записи</label>' +
+                        '<select id="cf-kind" class="gov-select">' +
+                            '<option' + (item.recordKind === 'Исковое заявление' ? ' selected' : '') + '>Исковое заявление</option>' +
+                            '<option' + (item.recordKind === 'Уголовное дело' ? ' selected' : '') + '>Уголовное дело</option>' +
+                            '<option' + (item.recordKind === 'Административное дело' ? ' selected' : '') + '>Административное дело</option>' +
+                            '<option' + (item.recordKind === 'Исковое заявление (апелляция)' ? ' selected' : '') + '>Исковое заявление (апелляция)</option>' +
+                        '</select></div>' +
+                    '</div>' +
+                    '<div class="grid-2" style="margin-bottom:12px;">' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Номер дела / заявления</label><input id="cf-num" class="gov-input" required value="' + escapeText(item.number) + '"></div>' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Дата регистрации</label><input id="cf-date" type="date" class="gov-input" required value="' + escapeText(item.date) + '"></div>' +
+                    '</div>' +
+                    '<div style="margin-bottom:12px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Стороны / Фигуранты</label><input id="cf-parties" class="gov-input" required value="' + escapeText(item.parties) + '"></div>' +
+                    '<div class="grid-2" style="margin-bottom:12px;">' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Судья</label><input id="cf-judge" class="gov-input" required value="' + escapeText(item.judge) + '"></div>' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Статус</label><input id="cf-status" class="gov-input" required value="' + escapeText(item.status) + '"></div>' +
+                    '</div>' +
+                    '<div style="margin-bottom:12px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Краткое описание / требование</label><textarea id="cf-summary" rows="2" class="gov-textarea" required>' + escapeText(item.summary) + '</textarea></div>' +
+                    '<div style="margin-bottom:16px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Прикрепить файл</label><input id="cf-file" type="file" class="gov-input">' +
+                        (item.fileName ? '<div class="font-meta" style="font-size:12px;color:var(--text-muted);margin-top:4px;">Текущий файл: ' + escapeText(item.fileName) + '</div>' : '') +
+                    '</div>' +
+                    '<div style="display:flex;justify-content:flex-end;gap:8px;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="closeGovModal()">Отмена</button>' +
+                        '<button type="submit" class="btn-gov">Сохранить</button>' +
+                    '</div>' +
+                '</form>'
+            );
+        }
+
+        function saveCaseRecord(e, existingId) {
+            e.preventDefault();
+            const prev = existingId ? appData.cases.find(function (c) { return c.id === existingId; }) : null;
+            readAttachedFile('cf-file', function (fileName, fileData) {
+                const record = {
+                    id: existingId || ('case-' + Date.now()),
+                    proceeding: document.getElementById('cf-proc').value,
+                    recordKind: document.getElementById('cf-kind').value,
+                    number: document.getElementById('cf-num').value.trim(),
+                    date: document.getElementById('cf-date').value,
+                    parties: document.getElementById('cf-parties').value.trim(),
+                    judge: document.getElementById('cf-judge').value.trim(),
+                    status: document.getElementById('cf-status').value.trim(),
+                    summary: document.getElementById('cf-summary').value.trim(),
+                    fileName: fileName || (prev ? prev.fileName : null),
+                    fileData: fileData || (prev ? prev.fileData : null)
+                };
+                if (existingId) {
+                    const idx = appData.cases.findIndex(function (c) { return c.id === existingId; });
+                    if (idx !== -1) appData.cases[idx] = record;
+                    recordEvent('Судопроизводство', 'Отредактировано дело № ' + record.number);
+                } else {
+                    appData.cases.unshift(record);
+                    recordEvent('Судопроизводство', 'Зарегистрировано дело № ' + record.number + ' (' + record.proceeding + ')');
+                }
+                savePortalData();
+                closeGovModal();
+                renderActiveSection();
+                showToast('Запись по делу сохранена.');
+            });
+        }
+
+        function downloadCaseAttachment(caseId) {
+            const c = appData.cases.find(function (item) { return item.id === caseId; });
+            if (c) triggerFileDownload(c.fileName, c.fileData);
+        }
+
+        function removeCaseRecord(caseId) {
+            const c = appData.cases.find(function (item) { return item.id === caseId; });
+            appData.cases = appData.cases.filter(function (item) { return item.id !== caseId; });
+            recordEvent('Судопроизводство', 'Удалена запись по делу № ' + (c ? c.number : caseId));
+            savePortalData();
+            renderActiveSection();
+            showToast('Запись удалена.');
+        }
+
+        function renderRequestsSection(container) {
+            const rowsHtml = appData.requests.length === 0
+                ? '<tr><td colspan="6" style="text-align:center;color:var(--text-muted);padding:20px;">Запросы не зарегистрированы.</td></tr>'
+                : appData.requests.map(function (r) {
+                    const fileBtn = r.fileName
+                        ? '<button type="button" class="btn-gov-outline" style="padding:3px 8px;font-size:12px;" onclick="downloadRequestFile(\'' + r.id + '\')"><i data-lucide="paperclip" style="width:13px;height:13px;"></i> ' + escapeText(r.fileName) + '</button>'
+                        : '<span class="font-meta" style="font-size:12px;color:var(--text-muted);">Нет файла</span>';
+                    return '<tr>' +
+                        '<td style="white-space:nowrap;">' + formatRuDate(r.sentDate) + '</td>' +
+                        '<td><strong>Кто:</strong> ' + escapeText(r.sender) + '<br><strong>Кому:</strong> ' + escapeText(r.recipient) + '</td>' +
+                        '<td>' + escapeText(r.requestText) + '</td>' +
+                        '<td>' + escapeText(r.responseText || 'Ожидается ответ') + '<div class="font-meta" style="font-size:12px;color:var(--text-muted);">Статус: ' + escapeText(r.status) + '</div></td>' +
+                        '<td>' + fileBtn + '</td>' +
+                        '<td style="white-space:nowrap;">' +
+                            '<button type="button" class="btn-gov-outline" style="padding:4px 9px;font-size:12px;margin-right:4px;" onclick="openRequestEditor(\'' + r.id + '\')">Изменить</button>' +
+                            '<button type="button" class="btn-gov-danger" onclick="removeRequestRecord(\'' + r.id + '\')">Удалить</button>' +
+                        '</td>' +
+                    '</tr>';
+                }).join('');
+
+            container.innerHTML =
+                '<div style="display:flex;justify-content:flex-end;margin-bottom:14px;">' +
+                    '<button type="button" class="btn-gov" onclick="openRequestEditor()"><i data-lucide="plus" style="width:15px;height:15px;"></i> Добавить судебный запрос</button>' +
+                '</div>' +
+                '<div class="table-wrap">' +
+                    '<table class="gov-table">' +
+                        '<thead><tr>' +
+                            '<th>Дата</th><th>Кто / Кому</th><th>Содержание запроса</th><th>Ответ и статус</th><th>Файл</th><th>Действия</th>' +
+                        '</tr></thead>' +
+                        '<tbody>' + rowsHtml + '</tbody>' +
+                    '</table>' +
+                '</div>';
+        }
+
+        function openRequestEditor(reqId) {
+            const item = reqId
+                ? appData.requests.find(function (r) { return r.id === reqId; })
+                : {
+                    sender: currentUser.login,
+                    recipient: '',
+                    sentDate: new Date().toISOString().slice(0, 10),
+                    requestText: '',
+                    responseText: '',
+                    status: 'Направлен',
+                    fileName: null,
+                    fileData: null
+                };
+
+            openGovModal(reqId ? 'Редактирование запроса' : 'Новый судебный запрос',
+                '<form onsubmit="saveRequestRecord(event, \'' + (reqId || '') + '\')">' +
+                    '<div class="grid-2" style="margin-bottom:12px;">' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Кто направил</label><input id="rf-sender" class="gov-input" required value="' + escapeText(item.sender) + '"></div>' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Кому направлен</label><input id="rf-recipient" class="gov-input" required value="' + escapeText(item.recipient) + '"></div>' +
+                    '</div>' +
+                    '<div class="grid-2" style="margin-bottom:12px;">' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Дата направления</label><input id="rf-date" type="date" class="gov-input" required value="' + escapeText(item.sentDate) + '"></div>' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Статус</label><select id="rf-status" class="gov-select">' +
+                            '<option' + (item.status === 'Направлен' ? ' selected' : '') + '>Направлен</option>' +
+                            '<option' + (item.status === 'Ответ получен' ? ' selected' : '') + '>Ответ получен</option>' +
+                        '</select></div>' +
+                    '</div>' +
+                    '<div style="margin-bottom:12px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Текст запроса</label><textarea id="rf-text" rows="2" class="gov-textarea" required>' + escapeText(item.requestText) + '</textarea></div>' +
+                    '<div style="margin-bottom:12px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Ответ на запрос</label><textarea id="rf-resp" rows="2" class="gov-textarea">' + escapeText(item.responseText) + '</textarea></div>' +
+                    '<div style="margin-bottom:16px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Прикрепить файл запроса или ответа</label><input id="rf-file" type="file" class="gov-input">' +
+                        (item.fileName ? '<div class="font-meta" style="font-size:12px;color:var(--text-muted);margin-top:4px;">Текущий файл: ' + escapeText(item.fileName) + '</div>' : '') +
+                    '</div>' +
+                    '<div style="display:flex;justify-content:flex-end;gap:8px;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="closeGovModal()">Отмена</button>' +
+                        '<button type="submit" class="btn-gov">Сохранить</button>' +
+                    '</div>' +
+                '</form>'
+            );
+        }
+
+        function saveRequestRecord(e, existingId) {
+            e.preventDefault();
+            const prev = existingId ? appData.requests.find(function (r) { return r.id === existingId; }) : null;
+            readAttachedFile('rf-file', function (fileName, fileData) {
+                const record = {
+                    id: existingId || ('req-' + Date.now()),
+                    sender: document.getElementById('rf-sender').value.trim(),
+                    recipient: document.getElementById('rf-recipient').value.trim(),
+                    sentDate: document.getElementById('rf-date').value,
+                    status: document.getElementById('rf-status').value,
+                    requestText: document.getElementById('rf-text').value.trim(),
+                    responseText: document.getElementById('rf-resp').value.trim(),
+                    fileName: fileName || (prev ? prev.fileName : null),
+                    fileData: fileData || (prev ? prev.fileData : null)
+                };
+                if (existingId) {
+                    const idx = appData.requests.findIndex(function (r) { return r.id === existingId; });
+                    if (idx !== -1) appData.requests[idx] = record;
+                    recordEvent('Реестр запросов', 'Обновлён запрос адресату: ' + record.recipient);
+                } else {
+                    appData.requests.unshift(record);
+                    recordEvent('Реестр запросов', 'Добавлен запрос адресату: ' + record.recipient);
+                }
+                savePortalData();
+                closeGovModal();
+                renderActiveSection();
+                showToast('Судебный запрос сохранён.');
+            });
+        }
+
+        function downloadRequestFile(reqId) {
+            const r = appData.requests.find(function (item) { return item.id === reqId; });
+            if (r) triggerFileDownload(r.fileName, r.fileData);
+        }
+
+        function removeRequestRecord(reqId) {
+            appData.requests = appData.requests.filter(function (r) { return r.id !== reqId; });
+            recordEvent('Реестр запросов', 'Удалён судебный запрос');
+            savePortalData();
+            renderActiveSection();
+            showToast('Запрос удалён.');
+        }
+
+        function renderAccountingSection(container) {
+            const totalIncome = appData.accounting
+                .filter(function (a) { return a.category === 'income'; })
+                .reduce(function (acc, a) { return acc + Number(a.amount || 0); }, 0);
+            const totalBonus = appData.accounting
+                .filter(function (a) { return a.category === 'bonus'; })
+                .reduce(function (acc, a) { return acc + Number(a.amount || 0); }, 0);
+            const totalExpense = appData.accounting
+                .filter(function (a) { return a.category === 'expense'; })
+                .reduce(function (acc, a) { return acc + Number(a.amount || 0); }, 0);
+            const currentBalance = totalIncome - totalBonus - totalExpense;
+
+            const rowsHtml = appData.accounting.length === 0
+                ? '<tr><td colspan="6" style="text-align:center;color:var(--text-muted);padding:20px;">Финансовые операции отсутствуют.</td></tr>'
+                : appData.accounting.map(function (a) {
+                    const typeLabel = a.category === 'income' ? 'Поступление' : (a.category === 'bonus' ? 'Премия' : 'Расход');
+                    const sign = a.category === 'income' ? '+' : '−';
+                    const colorStyle = a.category === 'income' ? 'color:var(--success);' : (a.category === 'expense' ? 'color:var(--danger);' : 'color:var(--navy);');
+                    return '<tr>' +
+                        '<td style="white-space:nowrap;">' + formatRuDate(a.date) + '</td>' +
+                        '<td style="font-weight:700;">' + typeLabel + '</td>' +
+                        '<td>' + escapeText(a.title) + '</td>' +
+                        '<td>' + escapeText(a.person) + '</td>' +
+                        '<td class="tabular-nums" style="font-weight:700;white-space:nowrap;' + colorStyle + '">' + sign + formatRubles(a.amount) + '</td>' +
+                        '<td style="white-space:nowrap;">' +
+                            '<button type="button" class="btn-gov-outline" style="padding:3px 8px;font-size:12px;margin-right:4px;" onclick="openFinanceDocument(\'receipt\', \'' + a.id + '\')">Чек</button>' +
+                            '<button type="button" class="btn-gov-danger" onclick="removeAccountingRecord(\'' + a.id + '\')">Удалить</button>' +
+                        '</td>' +
+                    '</tr>';
+                }).join('');
+
+            container.innerHTML =
+                '<div class="grid-4" style="margin-bottom:16px;">' +
+                    '<div class="gov-box-gray"><div class="font-meta" style="font-size:12px;color:var(--text-muted);">Поступившие средства</div><div class="tabular-nums" style="font-size:20px;font-weight:700;color:var(--success);margin-top:4px;">' + formatRubles(totalIncome) + '</div></div>' +
+                    '<div class="gov-box-gray"><div class="font-meta" style="font-size:12px;color:var(--text-muted);">Выдано премий</div><div class="tabular-nums" style="font-size:20px;font-weight:700;margin-top:4px;">' + formatRubles(totalBonus) + '</div></div>' +
+                    '<div class="gov-box-gray"><div class="font-meta" style="font-size:12px;color:var(--text-muted);">Расходы</div><div class="tabular-nums" style="font-size:20px;font-weight:700;color:var(--danger);margin-top:4px;">' + formatRubles(totalExpense) + '</div></div>' +
+                    '<div class="gov-box"><div class="font-meta" style="font-size:12px;color:var(--text-muted);">Остаток средств</div><div class="tabular-nums" style="font-size:20px;font-weight:700;margin-top:4px;">' + formatRubles(currentBalance) + '</div></div>' +
+                '</div>' +
+                '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-bottom:14px;">' +
+                    '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
+                        '<button type="button" class="btn-gov" onclick="openAccountingEditor(\'income\')"><i data-lucide="plus" style="width:15px;height:15px;"></i> Поступление</button>' +
+                        '<button type="button" class="btn-gov-outline" onclick="openAccountingEditor(\'bonus\')">Выдача премии</button>' +
+                        '<button type="button" class="btn-gov-outline" onclick="openAccountingEditor(\'expense\')">Расход</button>' +
+                    '</div>' +
+                    '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
+                        '<button type="button" class="btn-gov-gold" onclick="openFinanceDocument(\'receipt\')"><i data-lucide="receipt" style="width:15px;height:15px;"></i> Чек / Квитанция</button>' +
+                        '<button type="button" class="btn-gov-gold" onclick="openFinanceDocument(\'invoice\')"><i data-lucide="file-spreadsheet" style="width:15px;height:15px;"></i> Счёт на оплату</button>' +
+                        '<button type="button" class="btn-gov-gold" onclick="openFinanceDocument(\'statement\')"><i data-lucide="file-text" style="width:15px;height:15px;"></i> Выписка</button>' +
+                        '<button type="button" class="btn-gov-outline" onclick="toggleCalculatorWidget()"><i data-lucide="calculator" style="width:15px;height:15px;"></i> Калькулятор</button>' +
+                    '</div>' +
+                '</div>' +
+                '<div class="table-wrap">' +
+                    '<table class="gov-table">' +
+                        '<thead><tr><th>Дата</th><th>Операция</th><th>Основание</th><th>Ответственный</th><th>Сумма</th><th>Документы / Действия</th></tr></thead>' +
+                        '<tbody>' + rowsHtml + '</tbody>' +
+                    '</table>' +
+                '</div>';
+        }
+
+        function openAccountingEditor(category) {
+            const headingMap = {
+                income: 'Регистрация поступления средств',
+                bonus: 'Оформление выдачи премии',
+                expense: 'Регистрация расхода средств'
+            };
+            openGovModal(headingMap[category] || 'Финансовая операция',
+                '<form onsubmit="saveAccountingRecord(event, \'' + category + '\')">' +
+                    '<div class="grid-2" style="margin-bottom:12px;">' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Сумма (руб.)</label>' +
+                        '<div style="display:flex;gap:6px;"><input id="af-amount" type="number" step="0.01" min="0" class="gov-input" required>' +
+                        '<button type="button" class="btn-gov-outline" style="white-space:nowrap;" onclick="insertCalcIntoAmount()">Из калькулятора</button></div></div>' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Дата</label><input id="af-date" type="date" class="gov-input" required value="' + new Date().toISOString().slice(0, 10) + '"></div>' +
+                    '</div>' +
+                    '<div style="margin-bottom:12px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Назначение / основание</label><input id="af-title" class="gov-input" required></div>' +
+                    '<div style="margin-bottom:14px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Ответственное лицо / получатель</label><input id="af-person" class="gov-input" required value="' + escapeText(currentUser.login) + '"></div>' +
+                    '<div style="display:flex;justify-content:flex-end;gap:8px;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="closeGovModal()">Отмена</button>' +
+                        '<button type="submit" class="btn-gov">Провести операцию</button>' +
+                    '</div>' +
+                '</form>'
+            );
+        }
+
+        function saveAccountingRecord(e, category) {
+            e.preventDefault();
+            const record = {
+                id: 'acc-' + Date.now(),
+                category: category,
+                amount: Number(document.getElementById('af-amount').value) || 0,
+                date: document.getElementById('af-date').value,
+                title: document.getElementById('af-title').value.trim(),
+                person: document.getElementById('af-person').value.trim()
+            };
+            appData.accounting.unshift(record);
+            const label = category === 'income' ? 'Поступление' : (category === 'bonus' ? 'Премия' : 'Расход');
+            recordEvent('Бухгалтерия', label + ': ' + formatRubles(record.amount) + ' (' + record.title + ')');
+            savePortalData();
+            closeGovModal();
+            renderActiveSection();
+            showToast('Операция проведена.');
+        }
+
+        function removeAccountingRecord(accId) {
+            appData.accounting = appData.accounting.filter(function (a) { return a.id !== accId; });
+            recordEvent('Бухгалтерия', 'Удалена финансовая запись');
+            savePortalData();
+            renderActiveSection();
+            showToast('Запись удалена.');
+        }
+
+        function toggleCalculatorWidget() {
+            document.getElementById('calc-widget').classList.toggle('hidden');
+        }
+
+        function pressCalc(token) {
+            const screen = document.getElementById('calc-screen');
+            if (token === 'C') {
+                calcExpr = '0';
+            } else if (token === 'DEL') {
+                calcExpr = calcExpr.length > 1 ? calcExpr.slice(0, -1) : '0';
+            } else if (token === '=') {
+                try {
+                    const cleanExpr = calcExpr.replace(/[^0-9+\-*/.%()]/g, '');
+                    const result = Function('"use strict"; return (' + cleanExpr + ')')();
+                    calcExpr = isFinite(result) ? String(Math.round(result * 100) / 100) : '0';
+                } catch (err) {
+                    calcExpr = 'Ошибка';
+                }
+            } else {
+                if (calcExpr === '0' || calcExpr === 'Ошибка') calcExpr = token;
+                else calcExpr += token;
+            }
+            screen.textContent = calcExpr;
+        }
+
+        function insertCalcIntoAmount() {
+            const input = document.getElementById('af-amount');
+            if (!input) return;
+            const numeric = parseFloat(calcExpr.replace(',', '.'));
+            if (!isNaN(numeric) && isFinite(numeric)) {
+                input.value = Math.abs(numeric);
+                showToast('Значение подставлено из калькулятора.');
+            } else {
+                showToast('На экране калькулятора нет корректного числа.');
+            }
+        }
+
+        function openFinanceDocument(docKind, specificAccId) {
+            const todayStr = new Date().toLocaleDateString('ru-RU');
+            const docNo = String(Math.floor(100000 + Math.random() * 900000));
+            let docTitle = 'Финансовый документ';
+            let bodyBlock = '';
+
+            if (docKind === 'receipt') {
+                docTitle = 'Чек / Квитанция к финансовой операции';
+                const target = specificAccId
+                    ? appData.accounting.find(function (a) { return a.id === specificAccId; })
+                    : appData.accounting[0];
+                const opName = target
+                    ? (target.category === 'income' ? 'Поступление средств' : (target.category === 'bonus' ? 'Выдача премии' : 'Расход средств'))
+                    : 'Операция';
+                bodyBlock =
+                    '<p><strong>Номер квитанции:</strong> КВ-' + docNo + ' от ' + todayStr + '</p>' +
+                    '<p><strong>Вид операции:</strong> ' + escapeText(opName) + '</p>' +
+                    '<p><strong>Основание:</strong> ' + escapeText(target ? target.title : 'Указанное основание') + '</p>' +
+                    '<p><strong>Ответственное лицо:</strong> ' + escapeText(target ? target.person : currentUser.login) + '</p>' +
+                    '<p style="font-size:17px;font-weight:700;margin-top:10px;padding-top:8px;border-top:1px solid #DCDCDC;">Сумма: ' + formatRubles(target ? target.amount : 0) + '</p>';
+                recordEvent('Бухгалтерия', 'Сформирован документ: Чек/Квитанция КВ-' + docNo);
+            } else if (docKind === 'invoice') {
+                docTitle = 'Счёт на оплату';
+                bodyBlock =
+                    '<p><strong>Счёт №:</strong> СЧ-' + docNo + ' от ' + todayStr + '</p>' +
+                    '<p><strong>Учреждение:</strong> Нижегородский областной суд</p>' +
+                    '<p><strong>Плательщик:</strong> <span contenteditable="true">Укажите наименование плательщика</span></p>' +
+                    '<table style="width:100%;border-collapse:collapse;margin-top:10px;font-size:13px;">' +
+                        '<thead><tr style="background:#F5F5F5;"><th style="border:1px solid #DCDCDC;padding:7px;text-align:left;">Наименование платежа / услуги</th><th style="border:1px solid #DCDCDC;padding:7px;text-align:right;">Сумма</th></tr></thead>' +
+                        '<tbody><tr><td style="border:1px solid #DCDCDC;padding:7px;" contenteditable="true">Государственная пошлина / возмещение судебных расходов</td><td style="border:1px solid #DCDCDC;padding:7px;text-align:right;" contenteditable="true">' + formatRubles(0) + '</td></tr></tbody>' +
+                    '</table>';
+                recordEvent('Бухгалтерия', 'Сформирован документ: Счёт на оплату СЧ-' + docNo);
+            } else {
+                docTitle = 'Финансовая выписка по счёту учёта';
+                const sumIn = appData.accounting.filter(function (a) { return a.category === 'income'; }).reduce(function (s, a) { return s + Number(a.amount || 0); }, 0);
+                const sumBo = appData.accounting.filter(function (a) { return a.category === 'bonus'; }).reduce(function (s, a) { return s + Number(a.amount || 0); }, 0);
+                const sumEx = appData.accounting.filter(function (a) { return a.category === 'expense'; }).reduce(function (s, a) { return s + Number(a.amount || 0); }, 0);
+                const sumBal = sumIn - sumBo - sumEx;
+
+                const trList = appData.accounting.map(function (a) {
+                    const kindStr = a.category === 'income' ? 'Поступление' : (a.category === 'bonus' ? 'Премия' : 'Расход');
+                    return '<tr>' +
+                        '<td style="border:1px solid #DCDCDC;padding:6px;">' + formatRuDate(a.date) + '</td>' +
+                        '<td style="border:1px solid #DCDCDC;padding:6px;">' + kindStr + '</td>' +
+                        '<td style="border:1px solid #DCDCDC;padding:6px;">' + escapeText(a.title) + '</td>' +
+                        '<td style="border:1px solid #DCDCDC;padding:6px;text-align:right;">' + formatRubles(a.amount) + '</td>' +
+                    '</tr>';
+                }).join('');
+
+                bodyBlock =
+                    '<p><strong>Выписка №:</strong> ВП-' + docNo + ' от ' + todayStr + '</p>' +
+                    '<p style="background:#F5F5F5;border:1px solid #DCDCDC;padding:8px;font-size:13px;">' +
+                        '<strong>Поступления:</strong> ' + formatRubles(sumIn) + ' &nbsp;|&nbsp; ' +
+                        '<strong>Премии:</strong> ' + formatRubles(sumBo) + ' &nbsp;|&nbsp; ' +
+                        '<strong>Расходы:</strong> ' + formatRubles(sumEx) + ' &nbsp;|&nbsp; ' +
+                        '<strong>Остаток:</strong> ' + formatRubles(sumBal) +
+                    '</p>' +
+                    '<table style="width:100%;border-collapse:collapse;margin-top:8px;font-size:12px;">' +
+                        '<thead><tr style="background:#F5F5F5;"><th style="border:1px solid #DCDCDC;padding:6px;text-align:left;">Дата</th><th style="border:1px solid #DCDCDC;padding:6px;text-align:left;">Тип</th><th style="border:1px solid #DCDCDC;padding:6px;text-align:left;">Основание</th><th style="border:1px solid #DCDCDC;padding:6px;text-align:right;">Сумма</th></tr></thead>' +
+                        '<tbody>' + trList + '</tbody>' +
+                    '</table>';
+                recordEvent('Бухгалтерия', 'Сформирована финансовая выписка ВП-' + docNo);
+            }
+
+            openGovModal(docTitle,
+                '<div id="print-area" style="background:#FFFFFF;color:#292929;border:1px solid #DCDCDC;padding:18px;">' +
+                    '<div style="display:flex;align-items:center;gap:12px;border-bottom:2px solid #173653;padding-bottom:10px;margin-bottom:12px;">' +
+                        '<svg viewBox="0 0 84 96" width="38" height="44" xmlns="http://www.w3.org/2000/svg">' +
+                            '<path d="M42 4 L78 18 L74 56 C70 73 57 84 42 91 C27 84 14 73 10 56 L6 18 Z" fill="#173653" stroke="#A99262" stroke-width="3"/>' +
+                            '<line x1="42" y1="24" x2="42" y2="66" stroke="#A99262" stroke-width="2.5"/>' +
+                            '<line x1="22" y1="34" x2="62" y2="34" stroke="#A99262" stroke-width="2.2"/>' +
+                        '</svg>' +
+                        '<div>' +
+                            '<div style="font-weight:700;font-size:16px;color:#173653;">Нижегородский областной суд</div>' +
+                            '<div style="font-size:13px;color:#777777;">' + escapeText(docTitle) + '</div>' +
+                        '</div>' +
+                    '</div>' +
+                    '<div style="font-size:14px;">' + bodyBlock + '</div>' +
+                    '<div style="margin-top:24px;padding-top:10px;border-top:1px solid #DCDCDC;display:flex;justify-content:space-between;font-size:13px;">' +
+                        '<div>Исполнитель: <strong>' + escapeText(currentUser.login) + '</strong> (' + escapeText(currentUser.role) + ')</div>' +
+                        '<div>Подпись: ___________________</div>' +
+                    '</div>' +
+                '</div>' +
+                '<div style="display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:14px;">' +
+                    '<button type="button" class="btn-gov-outline" onclick="exportPrintableDoc(\'' + escapeText(docTitle) + '\', \'doc\')">Скачать .DOC</button>' +
+                    '<button type="button" class="btn-gov-outline" onclick="exportPrintableDoc(\'' + escapeText(docTitle) + '\', \'html\')">Скачать .HTML</button>' +
+                    '<button type="button" class="btn-gov" onclick="window.print()">Печать</button>' +
+                '</div>'
+            );
+        }
+
+        function exportPrintableDoc(docTitle, ext) {
+            const area = document.getElementById('print-area');
+            if (!area) return;
+            const fullHtml = '<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>' + escapeText(docTitle) +
+                '</title></head><body style="font-family:Arial,sans-serif;color:#292929;padding:24px;">' + area.innerHTML + '</body></html>';
+            const mime = ext === 'doc' ? 'application/msword' : 'text/html';
+            const blob = new Blob([fullHtml], { type: mime });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = docTitle.replace(/[^a-zA-Zа-яА-Я0-9_-]+/g, '_') + '.' + ext;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            showToast('Документ сохранён в формате .' + ext.toUpperCase());
+        }
+
+        function renderReprimandsSection(container) {
+            const rowsHtml = appData.reprimands.length === 0
+                ? '<tr><td colspan="7" style="text-align:center;color:var(--text-muted);padding:20px;">Записи о выговорах отсутствуют.</td></tr>'
+                : appData.reprimands.map(function (r) {
+                    const nextStatus = r.status === 'Действует' ? 'Снят' : 'Действует';
+                    const fileCell = r.fileName
+                        ? '<button type="button" class="btn-gov-outline" style="padding:3px 8px;font-size:12px;" onclick="downloadReprimandFile(\'' + r.id + '\')"><i data-lucide="paperclip" style="width:13px;height:13px;"></i> ' + escapeText(r.fileName) + '</button>'
+                        : '<span class="font-meta" style="font-size:12px;color:var(--text-muted);">Нет файла</span>';
+                    return '<tr>' +
+                        '<td style="white-space:nowrap;">' + formatRuDate(r.date) + '<div class="font-meta" style="font-size:12px;color:var(--text-muted);">№ ' + escapeText(r.orderNum) + '</div></td>' +
+                        '<td><strong>' + escapeText(r.employee) + '</strong></td>' +
+                        '<td>' + escapeText(r.reason) + '</td>' +
+                        '<td>' + escapeText(r.issuedBy) + '</td>' +
+                        '<td>' + fileCell + '</td>' +
+                        '<td style="font-weight:700;white-space:nowrap;">' + escapeText(r.status) + '</td>' +
+                        '<td style="white-space:nowrap;">' +
+                            '<button type="button" class="btn-gov-outline" style="padding:3px 8px;font-size:12px;margin-right:4px;" onclick="toggleReprimandState(\'' + r.id + '\')">Отметить: ' + nextStatus + '</button>' +
+                            '<button type="button" class="btn-gov-danger" onclick="removeReprimandRecord(\'' + r.id + '\')">Удалить</button>' +
+                        '</td>' +
+                    '</tr>';
+                }).join('');
+
+            container.innerHTML =
+                '<div style="display:flex;justify-content:flex-end;margin-bottom:14px;">' +
+                    '<button type="button" class="btn-gov" onclick="openReprimandEditor()"><i data-lucide="plus" style="width:15px;height:15px;"></i> Зафиксировать выговор</button>' +
+                '</div>' +
+                '<div class="table-wrap">' +
+                    '<table class="gov-table">' +
+                        '<thead><tr><th>Дата / Приказ</th><th>Сотрудник / Судья</th><th>Основание</th><th>Вынес</th><th>Файл</th><th>Статус</th><th>Действия</th></tr></thead>' +
+                        '<tbody>' + rowsHtml + '</tbody>' +
+                    '</table>' +
+                '</div>';
+        }
+
+        function openReprimandEditor() {
+            openGovModal('Вынесение и фиксация выговора',
+                '<form onsubmit="saveReprimandRecord(event)">' +
+                    '<div class="grid-2" style="margin-bottom:12px;">' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">ФИО сотрудника / судьи</label><input id="rep-emp" class="gov-input" required></div>' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Номер приказа / акта</label><input id="rep-order" class="gov-input" required></div>' +
+                    '</div>' +
+                    '<div class="grid-2" style="margin-bottom:12px;">' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Дата</label><input id="rep-date" type="date" class="gov-input" required value="' + new Date().toISOString().slice(0, 10) + '"></div>' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Ответственный</label><input id="rep-by" class="gov-input" required value="' + escapeText(currentUser.login) + '"></div>' +
+                    '</div>' +
+                    '<div style="margin-bottom:12px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Основание выговора</label><textarea id="rep-reason" rows="3" class="gov-textarea" required></textarea></div>' +
+                    '<div style="margin-bottom:14px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Прикрепить приказ / акт (необязательно)</label><input id="rep-file" type="file" class="gov-input"></div>' +
+                    '<div style="display:flex;justify-content:flex-end;gap:8px;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="closeGovModal()">Отмена</button>' +
+                        '<button type="submit" class="btn-gov">Зафиксировать</button>' +
+                    '</div>' +
+                '</form>'
+            );
+        }
+
+        function saveReprimandRecord(e) {
+            e.preventDefault();
+            readAttachedFile('rep-file', function (fileName, fileData) {
+                const record = {
+                    id: 'rep-' + Date.now(),
+                    employee: document.getElementById('rep-emp').value.trim(),
+                    orderNum: document.getElementById('rep-order').value.trim(),
+                    date: document.getElementById('rep-date').value,
+                    issuedBy: document.getElementById('rep-by').value.trim(),
+                    reason: document.getElementById('rep-reason').value.trim(),
+                    status: 'Действует',
+                    fileName: fileName,
+                    fileData: fileData
+                };
+                appData.reprimands.unshift(record);
+                recordEvent('Выговоры', 'Зафиксирован выговор (' + record.employee + ', приказ № ' + record.orderNum + ')');
+                savePortalData();
+                closeGovModal();
+                renderActiveSection();
+                showToast('Выговор зафиксирован.');
+            });
+        }
+
+        function downloadReprimandFile(repId) {
+            const item = appData.reprimands.find(function (r) { return r.id === repId; });
+            if (item) triggerFileDownload(item.fileName, item.fileData);
+        }
+
+        function toggleReprimandState(repId) {
+            const item = appData.reprimands.find(function (r) { return r.id === repId; });
+            if (!item) return;
+            item.status = item.status === 'Действует' ? 'Снят' : 'Действует';
+            recordEvent('Выговоры', 'Изменён статус выговора (' + item.employee + ') на «' + item.status + '»');
+            savePortalData();
+            renderActiveSection();
+        }
+
+        function removeReprimandRecord(repId) {
+            appData.reprimands = appData.reprimands.filter(function (r) { return r.id !== repId; });
+            recordEvent('Выговоры', 'Удалена запись о выговоре');
+            savePortalData();
+            renderActiveSection();
+            showToast('Запись удалена.');
+        }
+
+        function renderDocsSection(container) {
+            const rowsHtml = appData.docs.length === 0
+                ? '<tr><td colspan="5" style="text-align:center;color:var(--text-muted);padding:20px;">Документы не загружены.</td></tr>'
+                : appData.docs.map(function (d) {
+                    return '<tr>' +
+                        '<td style="white-space:nowrap;">' + formatRuDate(d.date) + '</td>' +
+                        '<td><strong>' + escapeText(d.title) + '</strong><div class="font-meta" style="font-size:12px;color:var(--text-muted);">Рег. № ' + escapeText(d.docNumber || '—') + '</div></td>' +
+                        '<td>' + escapeText(d.author) + '</td>' +
+                        '<td><button type="button" class="btn-gov-outline" style="padding:3px 8px;font-size:12px;" onclick="downloadDocAttachment(\'' + d.id + '\')"><i data-lucide="download" style="width:13px;height:13px;"></i> ' + escapeText(d.fileName || 'Файл') + '</button></td>' +
+                        '<td><button type="button" class="btn-gov-danger" onclick="removeDocRecord(\'' + d.id + '\')">Удалить</button></td>' +
+                    '</tr>';
+                }).join('');
+
+            container.innerHTML =
+                '<div style="display:flex;justify-content:flex-end;margin-bottom:14px;">' +
+                    '<button type="button" class="btn-gov" onclick="openDocEditor()"><i data-lucide="upload" style="width:15px;height:15px;"></i> Прикрепить документ</button>' +
+                '</div>' +
+                '<div class="table-wrap">' +
+                    '<table class="gov-table">' +
+                        '<thead><tr><th>Дата</th><th>Наименование документа</th><th>Автор</th><th>Файл</th><th>Действия</th></tr></thead>' +
+                        '<tbody>' + rowsHtml + '</tbody>' +
+                    '</table>' +
+                '</div>';
+        }
+
+        function openDocEditor() {
+            openGovModal('Добавление официального документа',
+                '<form onsubmit="saveDocRecord(event)">' +
+                    '<div class="grid-2" style="margin-bottom:12px;">' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Наименование документа</label><input id="df-title" class="gov-input" required></div>' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Номер / шифр</label><input id="df-num" class="gov-input" value="Д-2026"></div>' +
+                    '</div>' +
+                    '<div style="margin-bottom:14px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Файл документа</label><input id="df-file" type="file" class="gov-input" required></div>' +
+                    '<div style="display:flex;justify-content:flex-end;gap:8px;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="closeGovModal()">Отмена</button>' +
+                        '<button type="submit" class="btn-gov">Сохранить</button>' +
+                    '</div>' +
+                '</form>'
+            );
+        }
+
+        function saveDocRecord(e) {
+            e.preventDefault();
+            readAttachedFile('df-file', function (fileName, fileData) {
+                const record = {
+                    id: 'doc-' + Date.now(),
+                    title: document.getElementById('df-title').value.trim(),
+                    docNumber: document.getElementById('df-num').value.trim(),
+                    date: new Date().toISOString().slice(0, 10),
+                    author: currentUser.login,
+                    fileName: fileName || 'document.bin',
+                    fileData: fileData
+                };
+                appData.docs.unshift(record);
+                recordEvent('Документация', 'Добавлен документ: ' + record.title + ' (' + record.fileName + ')');
+                savePortalData();
+                closeGovModal();
+                renderActiveSection();
+                showToast('Документ добавлен.');
+            });
+        }
+
+        function downloadDocAttachment(docId) {
+            const d = appData.docs.find(function (item) { return item.id === docId; });
+            if (d) triggerFileDownload(d.fileName, d.fileData);
+        }
+
+        function removeDocRecord(docId) {
+            appData.docs = appData.docs.filter(function (d) { return d.id !== docId; });
+            recordEvent('Документация', 'Удалён документ');
+            savePortalData();
+            renderActiveSection();
+            showToast('Документ удалён.');
+        }
+
+        function renderNgupSection(container) {
+            const subtabs = [
+                { key: 'materials', label: 'Материалы' },
+                { key: 'lectures', label: 'Лекции' },
+                { key: 'practice', label: 'Практические задания' },
+                { key: 'exams', label: 'Экзаменационные' }
+            ];
+
+            const subtabBtns = subtabs.map(function (st) {
+                const cls = activeNgupSubtab === st.key ? 'btn-gov' : 'btn-gov-outline';
+                return '<button type="button" class="' + cls + '" onclick="selectNgupSubtab(\'' + st.key + '\')">' + st.label + '</button>';
+            }).join('');
+
+            const entries = appData.ngup.filter(function (item) { return item.subtab === activeNgupSubtab; });
+
+            const listHtml = entries.length === 0
+                ? '<div class="gov-box-gray" style="color:var(--text-muted);">В данном подразделе записи пока не созданы.</div>'
+                : entries.map(function (entry) {
+                    let bodyView = '';
+                    if (entry.type === 'word') {
+                        bodyView = '<div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border-line);">' + (entry.htmlContent || '') + '</div>';
+                    } else if (entry.type === 'table' && Array.isArray(entry.rows)) {
+                        const trs = entry.rows.map(function (row, idx) {
+                            const cells = row.map(function (cell) {
+                                const tag = idx === 0 ? 'th' : 'td';
+                                return '<' + tag + ' style="border:1px solid var(--border-line);padding:7px 10px;text-align:left;">' + escapeText(cell) + '</' + tag + '>';
+                            }).join('');
+                            return '<tr style="' + (idx === 0 ? 'background:var(--bg-sec);' : '') + '">' + cells + '</tr>';
+                        }).join('');
+                        bodyView = '<div class="table-wrap" style="margin-top:10px;"><table style="width:100%;border-collapse:collapse;font-size:13px;">' + trs + '</table></div>';
+                    } else if (entry.type === 'test') {
+                        const qCount = Array.isArray(entry.questions) ? entry.questions.length : 0;
+                        bodyView = '<div style="margin-top:10px;"><button type="button" class="btn-gov-gold" onclick="launchNgupTest(\'' + entry.id + '\')">Пройти тест (вопросов: ' + qCount + ')</button></div>';
+                    }
+
+                    const fileBar = entry.fileName
+                        ? '<div style="margin-top:10px;"><button type="button" class="btn-gov-outline" style="padding:3px 8px;font-size:12px;" onclick="downloadNgupFile(\'' + entry.id + '\')"><i data-lucide="paperclip" style="width:13px;height:13px;"></i> ' + escapeText(entry.fileName) + '</button></div>'
+                        : '';
+
+                    return '<div class="gov-box" style="margin-bottom:14px;">' +
+                        '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">' +
+                            '<div>' +
+                                '<div style="font-weight:700;font-size:16px;">' + escapeText(entry.title) + '</div>' +
+                                '<div class="font-meta" style="font-size:12px;color:var(--text-muted);">Дата: ' + formatRuDate(entry.date) + ' • Автор: ' + escapeText(entry.author) + '</div>' +
+                            '</div>' +
+                            '<button type="button" class="btn-gov-danger" onclick="removeNgupEntry(\'' + entry.id + '\')">Удалить</button>' +
+                        '</div>' +
+                        bodyView +
+                        fileBar +
+                    '</div>';
+                }).join('');
+
+            container.innerHTML =
+                '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-bottom:16px;">' +
+                    '<div style="display:flex;flex-wrap:wrap;gap:6px;">' + subtabBtns + '</div>' +
+                    '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="openNgupWordCreator()">+ Документ (Word)</button>' +
+                        '<button type="button" class="btn-gov-outline" onclick="openNgupTableCreator()">+ Таблица</button>' +
+                        '<button type="button" class="btn-gov" onclick="openNgupTestCreator()">+ Тест</button>' +
+                    '</div>' +
+                '</div>' +
+                '<div>' + listHtml + '</div>';
+        }
+
+        function selectNgupSubtab(key) {
+            activeNgupSubtab = key;
+            renderActiveSection();
+        }
+
+        function openNgupWordCreator() {
+            openGovModal('Создание текстового материала (стиль Word)',
+                '<form onsubmit="saveNgupWordEntry(event)">' +
+                    '<div style="margin-bottom:12px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Заголовок материала</label><input id="nw-title" class="gov-input" required></div>' +
+                    '<div style="display:flex;gap:6px;margin-bottom:8px;">' +
+                        '<button type="button" class="btn-gov-outline" style="padding:4px 10px;" onclick="document.execCommand(\'bold\')"><strong>Ж</strong></button>' +
+                        '<button type="button" class="btn-gov-outline" style="padding:4px 10px;" onclick="document.execCommand(\'italic\')"><em>К</em></button>' +
+                        '<button type="button" class="btn-gov-outline" style="padding:4px 10px;" onclick="document.execCommand(\'underline\')"><u>Ч</u></button>' +
+                        '<button type="button" class="btn-gov-outline" style="padding:4px 10px;" onclick="document.execCommand(\'insertUnorderedList\')">Список</button>' +
+                    '</div>' +
+                    '<div id="nw-editor" contenteditable="true" style="min-height:150px;border:1px solid var(--border-line);padding:10px;margin-bottom:12px;">Введите текст материала, лекции или задания...</div>' +
+                    '<div style="margin-bottom:14px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Прикрепить файл (необязательно)</label><input id="nw-file" type="file" class="gov-input"></div>' +
+                    '<div style="display:flex;justify-content:flex-end;gap:8px;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="closeGovModal()">Отмена</button>' +
+                        '<button type="submit" class="btn-gov">Сохранить</button>' +
+                    '</div>' +
+                '</form>'
+            );
+        }
+
+        function saveNgupWordEntry(e) {
+            e.preventDefault();
+            readAttachedFile('nw-file', function (fileName, fileData) {
+                const title = document.getElementById('nw-title').value.trim();
+                const htmlContent = document.getElementById('nw-editor').innerHTML;
+                appData.ngup.unshift({
+                    id: 'ngup-' + Date.now(),
+                    subtab: activeNgupSubtab,
+                    type: 'word',
+                    title: title,
+                    htmlContent: htmlContent,
+                    date: new Date().toISOString().slice(0, 10),
+                    author: currentUser.login,
+                    fileName: fileName,
+                    fileData: fileData
+                });
+                recordEvent('НГУП им. А. А. Краевского', 'Создан текстовый материал: ' + title);
+                savePortalData();
+                closeGovModal();
+                renderActiveSection();
+                showToast('Материал сохранён.');
+            });
+        }
+
+        function openNgupTableCreator() {
+            openGovModal('Конструктор таблицы НГУП им. А. А. Краевского',
+                '<form onsubmit="saveNgupTableEntry(event)">' +
+                    '<div style="margin-bottom:12px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Название таблицы</label><input id="nt-title" class="gov-input" required value="Учебная таблица"></div>' +
+                    '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">' +
+                        '<button type="button" class="btn-gov-outline" style="padding:4px 10px;font-size:12px;" onclick="addNgupTableRow()">+ Строка</button>' +
+                        '<button type="button" class="btn-gov-outline" style="padding:4px 10px;font-size:12px;" onclick="addNgupTableCol()">+ Столбец</button>' +
+                        '<button type="button" class="btn-gov-outline" style="padding:4px 10px;font-size:12px;" onclick="removeNgupTableRow()">− Строка</button>' +
+                        '<button type="button" class="btn-gov-outline" style="padding:4px 10px;font-size:12px;" onclick="removeNgupTableCol()">− Столбец</button>' +
+                    '</div>' +
+                    '<div id="nt-grid-wrap" class="table-wrap" style="margin-bottom:12px;">' +
+                        '<table id="nt-builder-table" style="width:100%;border-collapse:collapse;font-size:13px;">' +
+                            '<thead><tr style="background:var(--bg-sec);">' +
+                                '<th style="border:1px solid var(--border-line);padding:4px;"><input class="gov-input" style="padding:5px;" value="Тема / Показатель"></th>' +
+                                '<th style="border:1px solid var(--border-line);padding:4px;"><input class="gov-input" style="padding:5px;" value="Объём / Значение"></th>' +
+                                '<th style="border:1px solid var(--border-line);padding:4px;"><input class="gov-input" style="padding:5px;" value="Примечание"></th>' +
+                            '</tr></thead>' +
+                            '<tbody>' +
+                                '<tr>' +
+                                    '<td style="border:1px solid var(--border-line);padding:4px;"><input class="gov-input" style="padding:5px;" value="Занятие 1"></td>' +
+                                    '<td style="border:1px solid var(--border-line);padding:4px;"><input class="gov-input" style="padding:5px;" value="4 ак. ч."></td>' +
+                                    '<td style="border:1px solid var(--border-line);padding:4px;"><input class="gov-input" style="padding:5px;" value="Аудитория"></td>' +
+                                '</tr>' +
+                                '<tr>' +
+                                    '<td style="border:1px solid var(--border-line);padding:4px;"><input class="gov-input" style="padding:5px;" value="Занятие 2"></td>' +
+                                    '<td style="border:1px solid var(--border-line);padding:4px;"><input class="gov-input" style="padding:5px;" value="4 ак. ч."></td>' +
+                                    '<td style="border:1px solid var(--border-line);padding:4px;"><input class="gov-input" style="padding:5px;" value="Практикум"></td>' +
+                                '</tr>' +
+                            '</tbody>' +
+                        '</table>' +
+                    '</div>' +
+                    '<div style="margin-bottom:14px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Прикрепить файл (необязательно)</label><input id="nt-file" type="file" class="gov-input"></div>' +
+                    '<div style="display:flex;justify-content:flex-end;gap:8px;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="closeGovModal()">Отмена</button>' +
+                        '<button type="submit" class="btn-gov">Сохранить таблицу</button>' +
+                    '</div>' +
+                '</form>'
+            );
+        }
+
+        function addNgupTableRow() {
+            const tbl = document.getElementById('nt-builder-table');
+            if (!tbl) return;
+            const colCount = tbl.rows[0] ? tbl.rows[0].cells.length : 3;
+            const tr = tbl.tBodies[0].insertRow(-1);
+            for (let i = 0; i < colCount; i++) {
+                const td = tr.insertCell(-1);
+                td.style.border = '1px solid var(--border-line)';
+                td.style.padding = '4px';
+                td.innerHTML = '<input class="gov-input" style="padding:5px;" value="">';
+            }
+        }
+
+        function removeNgupTableRow() {
+            const tbl = document.getElementById('nt-builder-table');
+            if (!tbl || !tbl.tBodies[0] || tbl.tBodies[0].rows.length <= 1) return;
+            tbl.tBodies[0].deleteRow(-1);
+        }
+
+        function addNgupTableCol() {
+            const tbl = document.getElementById('nt-builder-table');
+            if (!tbl) return;
+            for (let r = 0; r < tbl.rows.length; r++) {
+                const rowEl = tbl.rows[r];
+                const cellEl = document.createElement(r === 0 ? 'th' : 'td');
+                cellEl.style.border = '1px solid var(--border-line)';
+                cellEl.style.padding = '4px';
+                cellEl.innerHTML = '<input class="gov-input" style="padding:5px;" value="">';
+                rowEl.appendChild(cellEl);
+            }
+        }
+
+        function removeNgupTableCol() {
+            const tbl = document.getElementById('nt-builder-table');
+            if (!tbl || !tbl.rows[0] || tbl.rows[0].cells.length <= 1) return;
+            for (let r = 0; r < tbl.rows.length; r++) {
+                tbl.rows[r].deleteCell(-1);
+            }
+        }
+
+        function saveNgupTableEntry(e) {
+            e.preventDefault();
+            const title = document.getElementById('nt-title').value.trim();
+            const tbl = document.getElementById('nt-builder-table');
+            const rows = [];
+            if (tbl) {
+                for (let r = 0; r < tbl.rows.length; r++) {
+                    const rowCells = [];
+                    const inputs = tbl.rows[r].querySelectorAll('input');
+                    for (let c = 0; c < inputs.length; c++) {
+                        rowCells.push(inputs[c].value.trim());
+                    }
+                    rows.push(rowCells);
+                }
+            }
+            readAttachedFile('nt-file', function (fileName, fileData) {
+                appData.ngup.unshift({
+                    id: 'ngup-' + Date.now(),
+                    subtab: activeNgupSubtab,
+                    type: 'table',
+                    title: title,
+                    rows: rows,
+                    date: new Date().toISOString().slice(0, 10),
+                    author: currentUser.login,
+                    fileName: fileName,
+                    fileData: fileData
+                });
+                recordEvent('НГУП им. А. А. Краевского', 'Добавлена таблица: ' + title);
+                savePortalData();
+                closeGovModal();
+                renderActiveSection();
+                showToast('Таблица сохранена.');
+            });
+        }
+
+        function openNgupTestCreator() {
+            openGovModal('Конструктор теста / экзаменационного задания',
+                '<form onsubmit="saveNgupTestEntry(event)">' +
+                    '<div style="margin-bottom:12px;"><label style="display:block;font-weight:700;margin-bottom:4px;">Название теста</label><input id="nq-title" class="gov-input" required></div>' +
+                    '<div class="font-meta" style="font-size:12px;color:var(--text-muted);margin-bottom:6px;">Формат строки: Вопрос | Вариант 1 | Вариант 2 | Вариант 3 | Номер правильного варианта (1–3)</div>' +
+                    '<textarea id="nq-lines" rows="5" class="gov-textarea" required style="margin-bottom:14px;">Какой орган осуществляет правосудие? | Суд | Прокуратура | Нотариат | 1</textarea>' +
+                    '<div style="display:flex;justify-content:flex-end;gap:8px;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="closeGovModal()">Отмена</button>' +
+                        '<button type="submit" class="btn-gov">Сохранить тест</button>' +
+                    '</div>' +
+                '</form>'
+            );
+        }
+
+        function saveNgupTestEntry(e) {
+            e.preventDefault();
+            const title = document.getElementById('nq-title').value.trim();
+            const questions = document.getElementById('nq-lines').value.trim().split('\n').map(function (line) {
+                const parts = line.split('|').map(function (p) { return p.trim(); });
+                const ansIdx = Math.max(0, Math.min(2, (parseInt(parts[4], 10) || 1) - 1));
+                return {
+                    question: parts[0] || 'Вопрос',
+                    options: [parts[1] || 'Вариант 1', parts[2] || 'Вариант 2', parts[3] || 'Вариант 3'],
+                    correctIndex: ansIdx
+                };
+            });
+            appData.ngup.unshift({
+                id: 'ngup-' + Date.now(),
+                subtab: activeNgupSubtab,
+                type: 'test',
+                title: title,
+                questions: questions,
+                date: new Date().toISOString().slice(0, 10),
+                author: currentUser.login
+            });
+            recordEvent('НГУП им. А. А. Краевского', 'Создан тест: ' + title);
+            savePortalData();
+            closeGovModal();
+            renderActiveSection();
+            showToast('Тест создан.');
+        }
+
+        function launchNgupTest(entryId) {
+            const testObj = appData.ngup.find(function (n) { return n.id === entryId; });
+            if (!testObj || !Array.isArray(testObj.questions)) return;
+            const qBlocks = testObj.questions.map(function (q, qIdx) {
+                const opts = q.options.map(function (opt, oIdx) {
+                    return '<label style="display:block;margin-bottom:5px;cursor:pointer;"><input type="radio" name="test_q_' + qIdx + '" value="' + oIdx + '" required> ' + escapeText(opt) + '</label>';
+                }).join('');
+                return '<div class="gov-box-gray" style="margin-bottom:12px;"><div style="font-weight:700;margin-bottom:6px;">' + (qIdx + 1) + '. ' + escapeText(q.question) + '</div>' + opts + '</div>';
+            }).join('');
+
+            openGovModal('Тестирование: ' + testObj.title,
+                '<form onsubmit="gradeNgupTest(event, \'' + entryId + '\')">' +
+                    qBlocks +
+                    '<div style="display:flex;justify-content:flex-end;gap:8px;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="closeGovModal()">Закрыть</button>' +
+                        '<button type="submit" class="btn-gov">Завершить и проверить</button>' +
+                    '</div>' +
+                '</form>'
+            );
+        }
+
+        function gradeNgupTest(e, entryId) {
+            e.preventDefault();
+            const testObj = appData.ngup.find(function (n) { return n.id === entryId; });
+            if (!testObj) return;
+            let correctCount = 0;
+            testObj.questions.forEach(function (q, qIdx) {
+                const chosen = document.querySelector('input[name="test_q_' + qIdx + '"]:checked');
+                if (chosen && Number(chosen.value) === Number(q.correctIndex)) {
+                    correctCount++;
+                }
+            });
+            recordEvent('НГУП им. А. А. Краевского', 'Пройден тест «' + testObj.title + '»: результат ' + correctCount + ' из ' + testObj.questions.length);
+            closeGovModal();
+            showToast('Результат теста: ' + correctCount + ' из ' + testObj.questions.length + '.');
+        }
+
+        function downloadNgupFile(entryId) {
+            const n = appData.ngup.find(function (item) { return item.id === entryId; });
+            if (n) triggerFileDownload(n.fileName, n.fileData);
+        }
+
+        function removeNgupEntry(entryId) {
+            appData.ngup = appData.ngup.filter(function (n) { return n.id !== entryId; });
+            recordEvent('НГУП им. А. А. Краевского', 'Удалён материал из раздела НГУП им. А. А. Краевского');
+            savePortalData();
+            renderActiveSection();
+            showToast('Запись удалена.');
+        }
+
+        function renderLogsSection(container) {
+            const sections = ['Все'].concat(PERMISSION_KEYS.map(function (p) { return p.label; }), ['Авторизация', 'Интерфейс', 'Система']);
+            const filterBtns = sections.map(function (sec) {
+                const cls = logSectionFilter === sec ? 'btn-gov' : 'btn-gov-outline';
+                return '<button type="button" class="' + cls + '" style="padding:5px 10px;font-size:12px;" onclick="selectLogFilter(\'' + escapeText(sec) + '\')">' + escapeText(sec) + '</button>';
+            }).join('');
+
+            const filteredLogs = logSectionFilter === 'Все'
+                ? appData.logs
+                : appData.logs.filter(function (l) { return l.section === logSectionFilter; });
+
+            const rowsHtml = filteredLogs.length === 0
+                ? '<tr><td colspan="4" style="text-align:center;color:var(--text-muted);padding:20px;">Записи журнала событий по выбранному фильтру отсутствуют.</td></tr>'
+                : filteredLogs.map(function (l) {
+                    return '<tr>' +
+                        '<td class="font-meta" style="font-size:12px;white-space:nowrap;">' + formatRuDateTime(l.timestamp) + '</td>' +
+                        '<td style="white-space:nowrap;">' + escapeText(l.actor) + '</td>' +
+                        '<td style="font-weight:700;white-space:nowrap;">' + escapeText(l.section) + '</td>' +
+                        '<td>' + escapeText(l.details) + '</td>' +
+                    '</tr>';
+                }).join('');
+
+            container.innerHTML =
+                '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;">' +
+                    '<div style="display:flex;flex-wrap:wrap;gap:6px;">' + filterBtns + '</div>' +
+                    '<button type="button" class="btn-gov-outline" onclick="exportLogsCsv()"><i data-lucide="download" style="width:14px;height:14px;"></i> Экспорт CSV</button>' +
+                '</div>' +
+                '<div class="table-wrap">' +
+                    '<table class="gov-table">' +
+                        '<thead><tr><th>Дата и время</th><th>Пользователь</th><th>Раздел</th><th>Событие</th></tr></thead>' +
+                        '<tbody>' + rowsHtml + '</tbody>' +
+                    '</table>' +
+                '</div>';
+        }
+
+        function selectLogFilter(sec) {
+            logSectionFilter = sec;
+            renderActiveSection();
+        }
+
+        function exportLogsCsv() {
+            const lines = ['"Дата и время";"Пользователь";"Раздел";"Событие"'];
+            appData.logs.forEach(function (l) {
+                const cols = [
+                    formatRuDateTime(l.timestamp),
+                    l.actor,
+                    l.section,
+                    l.details
+                ].map(function (v) {
+                    return '"' + String(v || '').replace(/"/g, '""') + '"';
+                });
+                lines.push(cols.join(';'));
+            });
+            const blob = new Blob(['\uFEFF' + lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = 'nnov_court_logs_' + new Date().toISOString().slice(0, 10) + '.csv';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            showToast('Журнал событий выгружен в CSV.');
+        }
+
+        function renderAccessSection(container) {
+            const userRows = appData.users.map(function (u) {
+                const isFounder = u.id === 'usr-founder';
+                const permLabels = u.role === 'Основатель'
+                    ? 'Все разделы'
+                    : (Array.isArray(u.permissions) && u.permissions.length > 0
+                        ? u.permissions.map(function (k) {
+                            const found = PERMISSION_KEYS.find(function (p) { return p.key === k; });
+                            return found ? found.label : k;
+                        }).join(', ')
+                        : 'Нет прав');
+                const statusText = u.active === false ? 'Отключён' : 'Активен';
+                const delBtn = isFounder
+                    ? ''
+                    : '<button type="button" class="btn-gov-danger" onclick="removeUserAccount(\'' + u.id + '\')">Удалить</button>';
+
+                return '<tr>' +
+                    '<td><strong>' + escapeText(u.login) + '</strong></td>' +
+                    '<td>' + escapeText(u.role) + '</td>' +
+                    '<td class="font-meta" style="font-size:12px;">' + escapeText(permLabels) + '</td>' +
+                    '<td style="font-weight:700;">' + statusText + '</td>' +
+                    '<td style="white-space:nowrap;">' +
+                        '<button type="button" class="btn-gov-outline" style="padding:4px 9px;font-size:12px;margin-right:4px;" onclick="openUserEditor(\'' + u.id + '\')">Права и пароль</button>' +
+                        delBtn +
+                    '</td>' +
+                '</tr>';
+            }).join('');
+
+            container.innerHTML =
+                '<div class="gov-box-gray" style="margin-bottom:16px;">' +
+                    '<h3 class="section-heading" style="margin-bottom:8px;">Код общего доступа к порталу</h3>' +
+                    '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">' +
+                        '<input id="cfg-access-code" class="gov-input" style="max-width:260px;" value="' + escapeText(appData.accessCode) + '">' +
+                        '<button type="button" class="btn-gov" onclick="savePortalAccessCode()">Сохранить код</button>' +
+                        '<button type="button" class="btn-gov-outline" onclick="copyAccessLink()">Копировать ссылку</button>' +
+                    '</div>' +
+                '</div>' +
+                '<div class="gov-box" style="margin-bottom:16px;">' +
+                    '<h3 class="section-heading" style="margin-bottom:8px;">Резервное копирование и сброс данных</h3>' +
+                    '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="exportBackupJson()">Экспорт JSON</button>' +
+                        '<label class="btn-gov-outline" style="cursor:pointer;">Импорт JSON<input type="file" accept=".json" style="display:none;" onchange="importBackupJson(event)"></label>' +
+                        '<button type="button" class="btn-gov-danger" onclick="resetDemoData()">Сбросить к исходным данным</button>' +
+                    '</div>' +
+                '</div>' +
+                '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">' +
+                    '<h3 class="section-heading" style="margin:0;">Учётные записи пользователей</h3>' +
+                    '<button type="button" class="btn-gov" onclick="openUserEditor()"><i data-lucide="user-plus" style="width:15px;height:15px;"></i> Добавить пользователя</button>' +
+                '</div>' +
+                '<div class="table-wrap">' +
+                    '<table class="gov-table">' +
+                        '<thead><tr><th>Логин</th><th>Роль</th><th>Доступные разделы</th><th>Статус</th><th>Действия</th></tr></thead>' +
+                        '<tbody>' + userRows + '</tbody>' +
+                    '</table>' +
+                '</div>';
+        }
+
+        function savePortalAccessCode() {
+            const newCode = document.getElementById('cfg-access-code').value.trim();
+            if (!newCode) {
+                showToast('Код доступа не может быть пустым.');
+                return;
+            }
+            appData.accessCode = newCode;
+            document.getElementById('footer-code-hint').textContent = 'Действующий код доступа: ' + appData.accessCode;
+            recordEvent('Доступы', 'Изменён код общего доступа к порталу');
+            savePortalData();
+            showToast('Код доступа сохранён.');
+        }
+
+        function openUserEditor(userId) {
+            const usr = userId
+                ? appData.users.find(function (u) { return u.id === userId; })
+                : {
+                    login: '',
+                    password: '',
+                    role: 'Судья',
+                    active: true,
+                    permissions: ['cases', 'requests', 'docs', 'ngup']
+                };
+
+            const roleOptions = ROLES.map(function (r) {
+                return '<option value="' + escapeText(r) + '"' + (usr.role === r ? ' selected' : '') + '>' + escapeText(r) + '</option>';
+            }).join('');
+
+            const permCheckboxes = PERMISSION_KEYS.map(function (p) {
+                const checked = Array.isArray(usr.permissions) && usr.permissions.indexOf(p.key) !== -1 ? ' checked' : '';
+                return '<label style="display:flex;align-items:center;gap:6px;padding:6px 8px;border:1px solid var(--border-line);background:var(--bg-main);cursor:pointer;">' +
+                    '<input type="checkbox" name="user_perm" value="' + p.key + '"' + checked + '> <span>' + escapeText(p.label) + '</span>' +
+                '</label>';
+            }).join('');
+
+            openGovModal(userId ? 'Редактирование пользователя' : 'Добавление пользователя',
+                '<form onsubmit="saveUserAccount(event, \'' + (userId || '') + '\')">' +
+                    '<div class="grid-2" style="margin-bottom:12px;">' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Логин</label><input id="uf-login" class="gov-input" required value="' + escapeText(usr.login) + '"></div>' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Пароль</label><input id="uf-pass" type="text" class="gov-input" required value="' + escapeText(usr.password) + '"></div>' +
+                    '</div>' +
+                    '<div class="grid-2" style="margin-bottom:12px;">' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Роль</label><select id="uf-role" class="gov-select">' + roleOptions + '</select></div>' +
+                        '<div><label style="display:block;font-weight:700;margin-bottom:4px;">Статус учётной записи</label><select id="uf-active" class="gov-select">' +
+                            '<option value="true"' + (usr.active !== false ? ' selected' : '') + '>Активен</option>' +
+                            '<option value="false"' + (usr.active === false ? ' selected' : '') + '>Отключён</option>' +
+                        '</select></div>' +
+                    '</div>' +
+                    '<div style="margin-bottom:14px;"><div style="font-weight:700;margin-bottom:6px;">Индивидуальные права доступа к разделам:</div>' +
+                        '<div class="grid-2">' + permCheckboxes + '</div>' +
+                    '</div>' +
+                    '<div style="display:flex;justify-content:flex-end;gap:8px;">' +
+                        '<button type="button" class="btn-gov-outline" onclick="closeGovModal()">Отмена</button>' +
+                        '<button type="submit" class="btn-gov">Сохранить</button>' +
+                    '</div>' +
+                '</form>'
+            );
+        }
+
+        function saveUserAccount(e, existingId) {
+            e.preventDefault();
+            const checkedPerms = Array.prototype.slice.call(document.querySelectorAll('input[name="user_perm"]:checked')).map(function (el) {
+                return el.value;
+            });
+
+            const account = {
+                id: existingId || ('usr-' + Date.now()),
+                login: document.getElementById('uf-login').value.trim(),
+                password: document.getElementById('uf-pass').value,
+                role: document.getElementById('uf-role').value,
+                active: document.getElementById('uf-active').value === 'true',
+                permissions: checkedPerms
+            };
+
+            if (existingId) {
+                const idx = appData.users.findIndex(function (u) { return u.id === existingId; });
+                if (idx !== -1) appData.users[idx] = account;
+                if (currentUser && currentUser.id === existingId) currentUser = account;
+                recordEvent('Доступы', 'Обновлены данные и права пользователя: ' + account.login + ' [' + account.role + ']');
+            } else {
+                appData.users.push(account);
+                recordEvent('Доступы', 'Создан пользователь: ' + account.login + ' [' + account.role + ']');
+            }
+
+            savePortalData();
+            closeGovModal();
+            renderNavigation();
+            renderActiveSection();
+            showToast('Учётная запись сохранена.');
+        }
+
+        function removeUserAccount(userId) {
+            if (userId === 'usr-founder') return;
+            const target = appData.users.find(function (u) { return u.id === userId; });
+            appData.users = appData.users.filter(function (u) { return u.id !== userId; });
+            recordEvent('Доступы', 'Удалён пользователь: ' + (target ? target.login : userId));
+            savePortalData();
+            renderActiveSection();
+            showToast('Пользователь удалён.');
+        }
+    </script>
+</body>
+</html>
